@@ -11,8 +11,10 @@ A desktop English vocabulary learning application built with React + Electron, t
 - **Frontend:** React 18 + TypeScript + TailwindCSS + Vite
 - **Desktop:** Electron (main process manages SQLite, renderer runs React)
 - **Database:** better-sqlite3 (runs in Electron main process, IPC bridge to renderer)
-- **Local dictionary:** ECDICT open-source dictionary (CSV imported into SQLite)
+- **Local dictionary:** ECDICT subset (~30,000 common words, pre-built SQLite shipped with app)
 - **External API:** Free Dictionary API (supplements examples, synonyms, collocations)
+- **State management:** Zustand (lightweight, hook-based)
+- **Native rebuild:** `@electron/rebuild` for better-sqlite3 compatibility
 - **UI language:** Chinese
 
 ## Architecture
@@ -36,6 +38,56 @@ Four-layer modular design:
 ```
 
 **IPC Bridge:** Electron main process exposes database operations via `ipcMain.handle()`. Renderer calls via `ipcRenderer.invoke()`. All DB access goes through a typed API layer — renderer never touches SQLite directly.
+
+**IPC API Contract (key channels):**
+- `db:words:lookup(word: string)` → `Word | null`
+- `db:words:search(prefix: string)` → `Word[]`
+- `db:words:upsert(word: Word)` → `void`
+- `db:favorites:list()` → `FavoriteWord[]`
+- `db:favorites:add(wordId: number)` → `void`
+- `db:favorites:remove(wordId: number)` → `void`
+- `db:learning:getRecord(wordId: number)` → `LearningRecord | null`
+- `db:learning:getDueForReview()` → `LearningRecord[]`
+- `db:learning:updateRecord(record: LearningRecord)` → `void`
+- `db:quiz:saveResult(result: QuizResult)` → `void`
+- `db:quiz:getSessionHistory(sessionId: string)` → `QuizResult[]`
+- `db:stats:get()` → `UserStats`
+- `db:stats:update(stats: Partial<UserStats>)` → `void`
+- `db:achievements:list()` → `Achievement[]`
+- `db:achievements:unlock(type: string)` → `void`
+
+## ECDICT Strategy
+
+Ship a **pre-built SQLite file** containing ~30,000 common English words (filtered from ECDICT by frequency). This avoids the problem of importing the full 3.4M-entry CSV at runtime.
+
+- **Build step:** A script (`scripts/build-dictionary.ts`) filters ECDICT CSV by word frequency, maps columns to our `words` schema, and produces `resources/dictionary.db`.
+- **Shipped with app:** The pre-built `dictionary.db` is bundled in the Electron `resources/` folder.
+- **First launch:** The app copies `dictionary.db` to the user data directory (`app.getPath('userData')/learnEnglish.db`) and creates additional tables (favorites, learning_records, etc.).
+- **Column mapping:** ECDICT `word` → `word`, `phonetic` → `phonetic`, `translation` → `definition_cn`, `definition` → `definition_en`, `exchange` → parsed for synonyms.
+- **Long tail:** Words not in the local subset are fetched from Free Dictionary API and cached into the same DB.
+
+## Database Migrations
+
+Schema versioning via a `schema_version` PRAGMA (`PRAGMA user_version`).
+
+- On startup, read `PRAGMA user_version` and compare to the app's expected version.
+- Run migration functions sequentially: `migrate_v0_to_v1()`, `migrate_v1_to_v2()`, etc.
+- Each migration is wrapped in a transaction.
+- The initial schema creation counts as v1.
+
+## Word Lifecycle
+
+A word progresses through these states:
+
+1. **Queried:** User searches a word → word is looked up (local + API) and displayed. A row exists in `words` table. No learning record yet.
+2. **Favorited:** User clicks the favorite button → row added to `favorites`. The word appears in the left panel word book.
+3. **Learning:** User clicks "Start Learning" or the word appears in a quiz → a `learning_records` row is created with default values (ease_factor=2.5, interval=0, repetitions=0, mastery=0, next_review_at=today).
+4. **Reviewing:** `next_review_at <= today` → word appears in "Today's Review" queue. After review, SM-2 updates the record.
+5. **Mastered:** mastery reaches 5 (derived from sustained high performance). Word still appears in review queue but at long intervals.
+
+**What counts as "learning a word" (+10 EXP):** Creating a new `learning_records` entry (first time only).
+**What counts as "reviewing" (+5 EXP):** Completing a review interaction on a word that already has a learning record.
+**"Today's Review" button:** Fetches all words where `next_review_at <= today`, presents them as flashcards with quality rating (0-5).
 
 ## Data Model
 
@@ -69,7 +121,7 @@ Four-layer modular design:
 | ease_factor | REAL | SM-2 ease factor, default 2.5 |
 | interval | INTEGER | Days until next review |
 | repetitions | INTEGER | Consecutive correct recalls |
-| mastery | INTEGER | 0-5 proficiency level |
+| mastery | INTEGER | 0-5 derived proficiency: floor(min(5, repetitions * 0.5 + avg_recent_quality * 0.5)) |
 | next_review_at | TEXT | ISO date for next review |
 | last_reviewed_at | TEXT | ISO timestamp of last review |
 
@@ -80,6 +132,7 @@ Four-layer modular design:
 | word_id | INTEGER FK | References words.id |
 | quiz_type | TEXT | 'choice', 'spell', or 'translate' |
 | is_correct | INTEGER | 0 or 1 |
+| session_id | TEXT | UUID grouping questions in one quiz session |
 | answered_at | TEXT | ISO timestamp |
 
 ### user_stats
@@ -129,7 +182,10 @@ else (forgot):
 
 ease_factor = max(1.3, ease_factor + (0.1 - (5-q) * (0.08 + (5-q) * 0.02)))
 next_review_at = today + interval days
-mastery = q
+
+# mastery is derived, not directly set from q:
+# mastery = floor(min(5, repetitions * 0.5 + avg_of_last_5_quality_ratings * 0.5))
+# This provides a stable proficiency measure that won't jump erratically.
 ```
 
 ## Gamification System
