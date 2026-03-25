@@ -1,0 +1,6334 @@
+[
+  {
+    "word": "apple",
+    "phonetic": "/ˈæp.əl/",
+    "definitionEn": "a round fruit with firm white flesh and a green, red, or yellow skin",
+    "definitionCn": "苹果",
+    "examples": [
+      "I eat an apple every morning for breakfast.",
+      "She picked a ripe apple from the tree.",
+      "Apple pie is a classic American dessert."
+    ],
+    "collocations": [
+      "apple pie",
+      "apple juice",
+      "apple tree",
+      "apple sauce"
+    ],
+    "synonyms": [],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "book",
+    "phonetic": "/bʊk/",
+    "definitionEn": "a set of printed pages fastened together inside a cover, or a piece of writing published in this way",
+    "definitionCn": "书；书籍",
+    "examples": [
+      "She spent the whole afternoon reading a book.",
+      "He wrote a book about his travels in Asia.",
+      "The library has thousands of books on every subject."
+    ],
+    "collocations": [
+      "book club",
+      "book store",
+      "book review",
+      "address book"
+    ],
+    "synonyms": [
+      "volume",
+      "tome",
+      "publication"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "cat",
+    "phonetic": "/kæt/",
+    "definitionEn": "a small animal with soft fur and sharp claws that people often keep as a pet",
+    "definitionCn": "猫",
+    "examples": [
+      "The cat sat on the warm windowsill.",
+      "She adopted a stray cat from the shelter.",
+      "The cat chased the mouse around the kitchen."
+    ],
+    "collocations": [
+      "cat food",
+      "stray cat",
+      "wild cat",
+      "cat nap"
+    ],
+    "synonyms": [
+      "feline",
+      "kitty",
+      "kitten"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "dog",
+    "phonetic": "/dɒɡ/",
+    "definitionEn": "a common animal kept as a pet or trained to guard property or hunt",
+    "definitionCn": "狗；犬",
+    "examples": [
+      "The dog barked loudly when a stranger approached.",
+      "He takes his dog for a walk every evening.",
+      "Dogs are often called man's best friend."
+    ],
+    "collocations": [
+      "dog food",
+      "dog walk",
+      "guide dog",
+      "hot dog"
+    ],
+    "synonyms": [
+      "canine",
+      "hound",
+      "pup"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "house",
+    "phonetic": "/haʊs/",
+    "definitionEn": "a building in which people live, usually with its own garden and entrance",
+    "definitionCn": "房子；住宅",
+    "examples": [
+      "They bought a new house in the suburbs.",
+      "The old house had four bedrooms and a large garden.",
+      "She decorated the house beautifully for the holidays."
+    ],
+    "collocations": [
+      "house key",
+      "house plant",
+      "house work",
+      "open house"
+    ],
+    "synonyms": [
+      "home",
+      "residence",
+      "dwelling",
+      "abode"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "water",
+    "phonetic": "/ˈwɔː.tər/",
+    "definitionEn": "the clear liquid that falls from the sky as rain and is essential for all life",
+    "definitionCn": "水",
+    "examples": [
+      "She drinks eight glasses of water every day.",
+      "The children played in the shallow water at the beach.",
+      "Water boils at 100 degrees Celsius."
+    ],
+    "collocations": [
+      "water bottle",
+      "water supply",
+      "running water",
+      "drinking water"
+    ],
+    "synonyms": [
+      "H2O",
+      "liquid"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "food",
+    "phonetic": "/fuːd/",
+    "definitionEn": "things that people or animals eat to give them energy and help them grow",
+    "definitionCn": "食物；食品",
+    "examples": [
+      "She loves trying different types of food from around the world.",
+      "The food at that restaurant was absolutely delicious.",
+      "We need to buy food for the picnic tomorrow."
+    ],
+    "collocations": [
+      "food chain",
+      "food bank",
+      "junk food",
+      "fast food"
+    ],
+    "synonyms": [
+      "nourishment",
+      "sustenance",
+      "cuisine",
+      "fare"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "time",
+    "phonetic": "/taɪm/",
+    "definitionEn": "the indefinite continued progress of existence and events in the past, present, and future",
+    "definitionCn": "时间；时刻",
+    "examples": [
+      "Time flies when you are having fun.",
+      "We don't have enough time to finish the project today.",
+      "She arrived just in time for the meeting."
+    ],
+    "collocations": [
+      "time zone",
+      "spare time",
+      "full-time",
+      "time management"
+    ],
+    "synonyms": [
+      "period",
+      "duration",
+      "moment",
+      "era"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "work",
+    "phonetic": "/wɜːk/",
+    "definitionEn": "activity involving mental or physical effort done to achieve a result",
+    "definitionCn": "工作；劳动",
+    "examples": [
+      "He goes to work every day by train.",
+      "She works hard to support her family.",
+      "The team worked together to complete the project on time."
+    ],
+    "collocations": [
+      "work out",
+      "work place",
+      "team work",
+      "hard work"
+    ],
+    "synonyms": [
+      "job",
+      "labor",
+      "employment",
+      "occupation"
+    ],
+    "antonyms": [
+      "rest",
+      "leisure",
+      "play"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "school",
+    "phonetic": "/skuːl/",
+    "definitionEn": "an institution for educating children",
+    "definitionCn": "学校",
+    "examples": [
+      "The children walk to school every morning.",
+      "She graduated from school with excellent grades.",
+      "The school has a large library and sports facilities."
+    ],
+    "collocations": [
+      "school bus",
+      "school year",
+      "high school",
+      "school uniform"
+    ],
+    "synonyms": [
+      "academy",
+      "institution",
+      "college"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "friend",
+    "phonetic": "/frend/",
+    "definitionEn": "a person with whom you have a bond of mutual affection, typically one exclusive of family",
+    "definitionCn": "朋友；友人",
+    "examples": [
+      "She is my best friend from primary school.",
+      "He made many new friends at university.",
+      "A good friend will always be honest with you."
+    ],
+    "collocations": [
+      "best friend",
+      "old friend",
+      "close friend",
+      "make friends"
+    ],
+    "synonyms": [
+      "companion",
+      "pal",
+      "buddy",
+      "ally"
+    ],
+    "antonyms": [
+      "enemy",
+      "foe",
+      "rival"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "family",
+    "phonetic": "/ˈfæm.ɪ.li/",
+    "definitionEn": "a group of people related to each other, especially parents and their children",
+    "definitionCn": "家庭；家族",
+    "examples": [
+      "Her family lives in a small town in the countryside.",
+      "They spend quality time together as a family every weekend.",
+      "Family is the most important thing in her life."
+    ],
+    "collocations": [
+      "family member",
+      "family tree",
+      "nuclear family",
+      "extended family"
+    ],
+    "synonyms": [
+      "household",
+      "kin",
+      "relatives"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "city",
+    "phonetic": "/ˈsɪt.i/",
+    "definitionEn": "a large town with a permanent population and important buildings or status",
+    "definitionCn": "城市；都市",
+    "examples": [
+      "New York is one of the most famous cities in the world.",
+      "She moved to the city to pursue her career.",
+      "The city center is always busy during rush hour."
+    ],
+    "collocations": [
+      "city center",
+      "city hall",
+      "inner city",
+      "city life"
+    ],
+    "synonyms": [
+      "metropolis",
+      "urban area",
+      "municipality"
+    ],
+    "antonyms": [
+      "village",
+      "countryside",
+      "rural area"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "day",
+    "phonetic": "/deɪ/",
+    "definitionEn": "a period of 24 hours as a unit of time, or the period from sunrise to sunset",
+    "definitionCn": "天；日；白天",
+    "examples": [
+      "It was a beautiful sunny day at the park.",
+      "She works eight hours a day.",
+      "He remembers the day he first met his wife."
+    ],
+    "collocations": [
+      "day off",
+      "day care",
+      "every day",
+      "day break"
+    ],
+    "synonyms": [
+      "daytime",
+      "24 hours"
+    ],
+    "antonyms": [
+      "night"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "year",
+    "phonetic": "/jɪər/",
+    "definitionEn": "a period of 365 days or 12 months, especially from January 1 to December 31",
+    "definitionCn": "年；一年",
+    "examples": [
+      "He has lived in London for five years.",
+      "The new year starts on January 1st.",
+      "She visited Japan last year and loved it."
+    ],
+    "collocations": [
+      "new year",
+      "year round",
+      "light year",
+      "school year"
+    ],
+    "synonyms": [
+      "annum",
+      "12 months"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "hand",
+    "phonetic": "/hænd/",
+    "definitionEn": "the part of the body at the end of the arm, used for grasping and holding",
+    "definitionCn": "手",
+    "examples": [
+      "She waved her hand to greet her friend.",
+      "He held the child's hand while crossing the street.",
+      "Please raise your hand if you have a question."
+    ],
+    "collocations": [
+      "hand shake",
+      "hand made",
+      "hand writing",
+      "second hand"
+    ],
+    "synonyms": [
+      "palm",
+      "fist"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "car",
+    "phonetic": "/kɑːr/",
+    "definitionEn": "a road vehicle with an engine that is used for transporting people",
+    "definitionCn": "汽车；轿车",
+    "examples": [
+      "He drives his car to work every morning.",
+      "The red car parked outside belongs to my neighbor.",
+      "She learned how to drive a car when she was 18."
+    ],
+    "collocations": [
+      "car park",
+      "car rental",
+      "race car",
+      "second-hand car"
+    ],
+    "synonyms": [
+      "automobile",
+      "vehicle",
+      "motor"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "money",
+    "phonetic": "/ˈmʌn.i/",
+    "definitionEn": "coins or banknotes that are used as a means of payment",
+    "definitionCn": "钱；金钱",
+    "examples": [
+      "She saves a portion of her money every month.",
+      "He spent all his money on a new computer.",
+      "Money cannot buy happiness, but it can make life easier."
+    ],
+    "collocations": [
+      "money back",
+      "pocket money",
+      "save money",
+      "spend money"
+    ],
+    "synonyms": [
+      "cash",
+      "currency",
+      "funds",
+      "capital"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "love",
+    "phonetic": "/lʌv/",
+    "definitionEn": "a strong feeling of deep affection for someone",
+    "definitionCn": "爱；热爱",
+    "examples": [
+      "She fell in love with him at first sight.",
+      "He loves his family more than anything in the world.",
+      "Love and kindness can change the world."
+    ],
+    "collocations": [
+      "fall in love",
+      "love story",
+      "love letter",
+      "in love with"
+    ],
+    "synonyms": [
+      "affection",
+      "adoration",
+      "devotion",
+      "fondness"
+    ],
+    "antonyms": [
+      "hate",
+      "dislike",
+      "loathing"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "music",
+    "phonetic": "/ˈmjuː.zɪk/",
+    "definitionEn": "sounds arranged in a way that is pleasant and has rhythm",
+    "definitionCn": "音乐",
+    "examples": [
+      "She listens to classical music while studying.",
+      "He plays music at a local café on weekends.",
+      "Music has the power to change your mood instantly."
+    ],
+    "collocations": [
+      "music player",
+      "background music",
+      "live music",
+      "music festival"
+    ],
+    "synonyms": [
+      "melody",
+      "tune",
+      "harmony",
+      "sound"
+    ],
+    "antonyms": [
+      "noise",
+      "silence"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "happy",
+    "phonetic": "/ˈhæp.i/",
+    "definitionEn": "feeling or showing pleasure or contentment",
+    "definitionCn": "快乐的；幸福的",
+    "examples": [
+      "She felt happy when she heard the good news.",
+      "The children were happy playing in the garden.",
+      "He is happy with his new job and colleagues."
+    ],
+    "collocations": [
+      "happy ending",
+      "happy hour",
+      "happy birthday",
+      "feel happy"
+    ],
+    "synonyms": [
+      "joyful",
+      "cheerful",
+      "content",
+      "pleased",
+      "delighted"
+    ],
+    "antonyms": [
+      "sad",
+      "unhappy",
+      "miserable",
+      "depressed"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "big",
+    "phonetic": "/bɪɡ/",
+    "definitionEn": "large in size, amount, or extent",
+    "definitionCn": "大的；重要的",
+    "examples": [
+      "They live in a big house with a swimming pool.",
+      "He made a big mistake at work.",
+      "She has big plans for the future."
+    ],
+    "collocations": [
+      "big deal",
+      "big screen",
+      "big picture",
+      "big data"
+    ],
+    "synonyms": [
+      "large",
+      "huge",
+      "enormous",
+      "great",
+      "vast"
+    ],
+    "antonyms": [
+      "small",
+      "little",
+      "tiny",
+      "minute"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "good",
+    "phonetic": "/ɡʊd/",
+    "definitionEn": "having the qualities required for a particular role; of a high standard",
+    "definitionCn": "好的；良好的",
+    "examples": [
+      "She is a very good student who always does her homework.",
+      "That was a good movie — I highly recommend it.",
+      "He has a good heart and always helps others."
+    ],
+    "collocations": [
+      "good luck",
+      "good morning",
+      "feel good",
+      "good will"
+    ],
+    "synonyms": [
+      "excellent",
+      "fine",
+      "great",
+      "wonderful",
+      "superb"
+    ],
+    "antonyms": [
+      "bad",
+      "poor",
+      "terrible",
+      "awful"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "new",
+    "phonetic": "/njuː/",
+    "definitionEn": "produced, introduced, or discovered recently for the first time; not existing before",
+    "definitionCn": "新的；最新的",
+    "examples": [
+      "She bought a new dress for the party.",
+      "He started a new job last week.",
+      "The new building is taller than all the others."
+    ],
+    "collocations": [
+      "brand new",
+      "new year",
+      "new born",
+      "new comer"
+    ],
+    "synonyms": [
+      "fresh",
+      "novel",
+      "recent",
+      "modern",
+      "latest"
+    ],
+    "antonyms": [
+      "old",
+      "ancient",
+      "outdated",
+      "used"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "old",
+    "phonetic": "/əʊld/",
+    "definitionEn": "having lived for a long time; no longer young",
+    "definitionCn": "老的；旧的；年老的",
+    "examples": [
+      "He is an old man who has seen many changes in the world.",
+      "She found an old photograph in the attic.",
+      "The old bridge was built over 200 years ago."
+    ],
+    "collocations": [
+      "old fashioned",
+      "old friend",
+      "grow old",
+      "old age"
+    ],
+    "synonyms": [
+      "aged",
+      "ancient",
+      "elderly",
+      "antique",
+      "vintage"
+    ],
+    "antonyms": [
+      "new",
+      "young",
+      "modern",
+      "fresh"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "beautiful",
+    "phonetic": "/ˈbjuː.tɪ.fəl/",
+    "definitionEn": "pleasing the senses or mind aesthetically",
+    "definitionCn": "美丽的；漂亮的",
+    "examples": [
+      "The sunset over the ocean was absolutely beautiful.",
+      "She wore a beautiful dress to the wedding.",
+      "The garden is beautiful in spring when the flowers bloom."
+    ],
+    "collocations": [
+      "beautiful scenery",
+      "beautiful weather",
+      "strikingly beautiful"
+    ],
+    "synonyms": [
+      "gorgeous",
+      "stunning",
+      "lovely",
+      "attractive",
+      "pretty"
+    ],
+    "antonyms": [
+      "ugly",
+      "plain",
+      "unattractive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "run",
+    "phonetic": "/rʌn/",
+    "definitionEn": "to move at a speed faster than walking by moving the legs more rapidly",
+    "definitionCn": "跑；奔跑",
+    "examples": [
+      "She runs five kilometers every morning before work.",
+      "The children ran across the field laughing.",
+      "He ran to catch the bus but missed it."
+    ],
+    "collocations": [
+      "run away",
+      "run out of",
+      "run into",
+      "hit and run"
+    ],
+    "synonyms": [
+      "sprint",
+      "jog",
+      "dash",
+      "race"
+    ],
+    "antonyms": [
+      "walk",
+      "crawl",
+      "stop"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "eat",
+    "phonetic": "/iːt/",
+    "definitionEn": "to put food in your mouth, chew it, and swallow it",
+    "definitionCn": "吃；进食",
+    "examples": [
+      "They eat dinner together as a family every evening.",
+      "She doesn't eat meat — she has been vegetarian for years.",
+      "He ate a large breakfast before the long journey."
+    ],
+    "collocations": [
+      "eat out",
+      "eat up",
+      "eat healthy",
+      "eat breakfast"
+    ],
+    "synonyms": [
+      "consume",
+      "devour",
+      "dine",
+      "munch"
+    ],
+    "antonyms": [
+      "fast",
+      "starve"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "sleep",
+    "phonetic": "/sliːp/",
+    "definitionEn": "to rest with the eyes closed and the body inactive for a period of time",
+    "definitionCn": "睡觉；睡眠",
+    "examples": [
+      "She needs at least eight hours of sleep each night.",
+      "The baby slept peacefully in its crib.",
+      "He couldn't sleep because of the noise outside."
+    ],
+    "collocations": [
+      "fall asleep",
+      "sleep well",
+      "deep sleep",
+      "sleep deprivation"
+    ],
+    "synonyms": [
+      "rest",
+      "slumber",
+      "doze",
+      "nap"
+    ],
+    "antonyms": [
+      "wake",
+      "awaken",
+      "stay awake"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "think",
+    "phonetic": "/θɪŋk/",
+    "definitionEn": "to use your mind to consider a problem or situation",
+    "definitionCn": "思考；认为",
+    "examples": [
+      "She needs time to think before making a decision.",
+      "He thinks that the project will be finished by Friday.",
+      "Think carefully before you answer the question."
+    ],
+    "collocations": [
+      "think about",
+      "think of",
+      "think over",
+      "think tank"
+    ],
+    "synonyms": [
+      "consider",
+      "ponder",
+      "reflect",
+      "contemplate",
+      "believe"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "talk",
+    "phonetic": "/tɔːk/",
+    "definitionEn": "to speak in order to give information or express ideas or feelings",
+    "definitionCn": "说话；交谈",
+    "examples": [
+      "They talked for hours about their childhood memories.",
+      "She talks to her parents on the phone every Sunday.",
+      "He gave a talk on climate change at the conference."
+    ],
+    "collocations": [
+      "talk about",
+      "small talk",
+      "talk show",
+      "talk back"
+    ],
+    "synonyms": [
+      "speak",
+      "chat",
+      "converse",
+      "discuss"
+    ],
+    "antonyms": [
+      "listen",
+      "be silent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "child",
+    "phonetic": "/tʃaɪld/",
+    "definitionEn": "a young human being below the age of puberty or below the legal age of majority",
+    "definitionCn": "孩子；儿童",
+    "examples": [
+      "Every child deserves access to good education.",
+      "The child smiled when given a piece of cake.",
+      "She was a very curious child who asked many questions."
+    ],
+    "collocations": [
+      "child care",
+      "child hood",
+      "gifted child",
+      "only child"
+    ],
+    "synonyms": [
+      "kid",
+      "youngster",
+      "youth",
+      "infant"
+    ],
+    "antonyms": [
+      "adult",
+      "grown-up"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "learn",
+    "phonetic": "/lɜːn/",
+    "definitionEn": "to gain knowledge or skill by studying, practising, or being taught",
+    "definitionCn": "学习；学会",
+    "examples": [
+      "She is learning to play the piano.",
+      "Children learn best when they are engaged and interested.",
+      "He learned how to code from online tutorials."
+    ],
+    "collocations": [
+      "learn from",
+      "learn by heart",
+      "lifelong learning",
+      "learn a language"
+    ],
+    "synonyms": [
+      "study",
+      "acquire",
+      "master",
+      "absorb"
+    ],
+    "antonyms": [
+      "forget",
+      "unlearn",
+      "ignore"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "help",
+    "phonetic": "/help/",
+    "definitionEn": "to make it easier for someone to do something by offering one's services",
+    "definitionCn": "帮助；援助",
+    "examples": [
+      "She always helps her colleagues when they are overwhelmed.",
+      "Can you help me carry these heavy bags?",
+      "His advice helped her make the right decision."
+    ],
+    "collocations": [
+      "help out",
+      "help desk",
+      "self help",
+      "ask for help"
+    ],
+    "synonyms": [
+      "assist",
+      "aid",
+      "support",
+      "facilitate"
+    ],
+    "antonyms": [
+      "hinder",
+      "obstruct",
+      "impede"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "start",
+    "phonetic": "/stɑːt/",
+    "definitionEn": "to begin to do something or happen",
+    "definitionCn": "开始；启动",
+    "examples": [
+      "She started a new business last year.",
+      "The movie starts at 8 o'clock in the evening.",
+      "He started learning French three months ago."
+    ],
+    "collocations": [
+      "start up",
+      "fresh start",
+      "head start",
+      "start over"
+    ],
+    "synonyms": [
+      "begin",
+      "commence",
+      "initiate",
+      "launch"
+    ],
+    "antonyms": [
+      "stop",
+      "finish",
+      "end",
+      "conclude"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "life",
+    "phonetic": "/laɪf/",
+    "definitionEn": "the condition that distinguishes animals and plants from inorganic matter",
+    "definitionCn": "生命；生活；人生",
+    "examples": [
+      "She lived a long and fulfilling life.",
+      "Life in the countryside is very peaceful and quiet.",
+      "He values every moment of his life since his recovery."
+    ],
+    "collocations": [
+      "life style",
+      "life time",
+      "life span",
+      "social life"
+    ],
+    "synonyms": [
+      "existence",
+      "living",
+      "being"
+    ],
+    "antonyms": [
+      "death"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "world",
+    "phonetic": "/wɜːld/",
+    "definitionEn": "the earth, together with all of its countries and people",
+    "definitionCn": "世界；地球",
+    "examples": [
+      "She wants to travel around the world one day.",
+      "The world population has exceeded eight billion people.",
+      "Technology has made the world a smaller place."
+    ],
+    "collocations": [
+      "world wide",
+      "world record",
+      "third world",
+      "world class"
+    ],
+    "synonyms": [
+      "earth",
+      "globe",
+      "universe",
+      "planet"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "place",
+    "phonetic": "/pleɪs/",
+    "definitionEn": "a particular position, point, or area in space; a specific location",
+    "definitionCn": "地方；地点；位置",
+    "examples": [
+      "This is one of my favorite places to visit.",
+      "He found a good place to park his car.",
+      "She felt at home in her new place."
+    ],
+    "collocations": [
+      "place of birth",
+      "take place",
+      "in place",
+      "market place"
+    ],
+    "synonyms": [
+      "location",
+      "spot",
+      "site",
+      "area",
+      "region"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "people",
+    "phonetic": "/ˈpiː.pəl/",
+    "definitionEn": "human beings in general; a group of persons",
+    "definitionCn": "人；人们；民众",
+    "examples": [
+      "Many people came to watch the street performance.",
+      "She enjoys meeting new people from different cultures.",
+      "People all over the world celebrate New Year."
+    ],
+    "collocations": [
+      "people skills",
+      "business people",
+      "young people",
+      "people power"
+    ],
+    "synonyms": [
+      "persons",
+      "individuals",
+      "humans",
+      "folk"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "question",
+    "phonetic": "/ˈkwes.tʃən/",
+    "definitionEn": "a sentence or phrase used to find out information",
+    "definitionCn": "问题；疑问",
+    "examples": [
+      "She asked a very insightful question during the lecture.",
+      "The teacher answered every student's question patiently.",
+      "Is there any question about the new policy?"
+    ],
+    "collocations": [
+      "question mark",
+      "raise a question",
+      "open question",
+      "key question"
+    ],
+    "synonyms": [
+      "query",
+      "inquiry",
+      "interrogation",
+      "issue"
+    ],
+    "antonyms": [
+      "answer",
+      "reply",
+      "response"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "answer",
+    "phonetic": "/ˈɑːn.sər/",
+    "definitionEn": "a thing said, written, or done in reaction to a question or situation",
+    "definitionCn": "回答；答案",
+    "examples": [
+      "She couldn't find the answer to the math problem.",
+      "He answered every question confidently in the interview.",
+      "The answer is not always obvious at first glance."
+    ],
+    "collocations": [
+      "answer back",
+      "correct answer",
+      "answer key",
+      "final answer"
+    ],
+    "synonyms": [
+      "reply",
+      "response",
+      "solution"
+    ],
+    "antonyms": [
+      "question",
+      "query",
+      "ask"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "problem",
+    "phonetic": "/ˈprɒb.ləm/",
+    "definitionEn": "a matter or situation regarded as unwelcome or harmful and needing to be dealt with",
+    "definitionCn": "问题；难题",
+    "examples": [
+      "He solved the complex math problem in just five minutes.",
+      "The company faces a serious financial problem.",
+      "Communication is the key to solving most problems."
+    ],
+    "collocations": [
+      "solve a problem",
+      "problem solving",
+      "major problem",
+      "health problem"
+    ],
+    "synonyms": [
+      "issue",
+      "challenge",
+      "difficulty",
+      "obstacle",
+      "dilemma"
+    ],
+    "antonyms": [
+      "solution",
+      "answer"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "idea",
+    "phonetic": "/aɪˈdɪə/",
+    "definitionEn": "a thought or suggestion about what to do or how to approach something",
+    "definitionCn": "主意；想法；概念",
+    "examples": [
+      "She had a brilliant idea for the marketing campaign.",
+      "That's a great idea — let's try it right away.",
+      "He was full of creative ideas from an early age."
+    ],
+    "collocations": [
+      "great idea",
+      "no idea",
+      "key idea",
+      "come up with an idea"
+    ],
+    "synonyms": [
+      "concept",
+      "notion",
+      "thought",
+      "plan",
+      "suggestion"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "important",
+    "phonetic": "/ɪmˈpɔː.tənt/",
+    "definitionEn": "of great significance or value; likely to have a profound effect",
+    "definitionCn": "重要的；重大的",
+    "examples": [
+      "It is important to stay hydrated throughout the day.",
+      "She played an important role in the project's success.",
+      "Health is the most important thing in life."
+    ],
+    "collocations": [
+      "very important",
+      "important role",
+      "crucially important",
+      "important decision"
+    ],
+    "synonyms": [
+      "significant",
+      "crucial",
+      "vital",
+      "essential",
+      "key"
+    ],
+    "antonyms": [
+      "unimportant",
+      "trivial",
+      "insignificant",
+      "minor"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "different",
+    "phonetic": "/ˈdɪf.ər.ənt/",
+    "definitionEn": "not the same as another or each other; unlike in nature or quality",
+    "definitionCn": "不同的；有差异的",
+    "examples": [
+      "The two sisters have very different personalities.",
+      "This version is quite different from the original.",
+      "People from different cultures have different customs."
+    ],
+    "collocations": [
+      "completely different",
+      "totally different",
+      "different from",
+      "make a difference"
+    ],
+    "synonyms": [
+      "distinct",
+      "unlike",
+      "diverse",
+      "varied",
+      "dissimilar"
+    ],
+    "antonyms": [
+      "same",
+      "similar",
+      "identical",
+      "alike"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "change",
+    "phonetic": "/tʃeɪndʒ/",
+    "definitionEn": "to make or become different; to replace one thing with another",
+    "definitionCn": "改变；变化",
+    "examples": [
+      "The weather can change very quickly in this region.",
+      "She decided to change her career after ten years.",
+      "Technology has changed the way we communicate."
+    ],
+    "collocations": [
+      "change of mind",
+      "climate change",
+      "exchange",
+      "sea change"
+    ],
+    "synonyms": [
+      "alter",
+      "modify",
+      "transform",
+      "shift",
+      "adjust"
+    ],
+    "antonyms": [
+      "keep",
+      "maintain",
+      "preserve",
+      "remain"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "understand",
+    "phonetic": "/ˌʌn.dəˈstænd/",
+    "definitionEn": "to know the meaning of something or to know how or why something happens",
+    "definitionCn": "理解；懂得；明白",
+    "examples": [
+      "She didn't understand the instructions and asked for help.",
+      "It took him a while to understand the new software.",
+      "Understanding another culture requires time and empathy."
+    ],
+    "collocations": [
+      "understand each other",
+      "come to understand",
+      "fully understand"
+    ],
+    "synonyms": [
+      "comprehend",
+      "grasp",
+      "realize",
+      "appreciate",
+      "follow"
+    ],
+    "antonyms": [
+      "misunderstand",
+      "confuse"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "experience",
+    "phonetic": "/ɪkˈspɪər.i.əns/",
+    "definitionEn": "practical contact with and observation of facts or events",
+    "definitionCn": "经验；体验；经历",
+    "examples": [
+      "She has 10 years of experience in marketing.",
+      "Traveling abroad was a life-changing experience for him.",
+      "The job requires experience with data analysis tools."
+    ],
+    "collocations": [
+      "work experience",
+      "life experience",
+      "gain experience",
+      "learning experience"
+    ],
+    "synonyms": [
+      "knowledge",
+      "practice",
+      "background",
+      "skill",
+      "know-how"
+    ],
+    "antonyms": [
+      "inexperience",
+      "ignorance"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "information",
+    "phonetic": "/ˌɪn.fəˈmeɪ.ʃən/",
+    "definitionEn": "facts or details about someone or something",
+    "definitionCn": "信息；资讯；情报",
+    "examples": [
+      "Please provide your contact information on the form.",
+      "She looked up information about the topic online.",
+      "The brochure contains all the information you need."
+    ],
+    "collocations": [
+      "personal information",
+      "information technology",
+      "gather information",
+      "access information"
+    ],
+    "synonyms": [
+      "data",
+      "facts",
+      "details",
+      "knowledge",
+      "intelligence"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "create",
+    "phonetic": "/kriˈeɪt/",
+    "definitionEn": "to bring something into existence; to produce through imagination or work",
+    "definitionCn": "创造；创建；制造",
+    "examples": [
+      "She created a beautiful painting using watercolors.",
+      "The company wants to create more job opportunities.",
+      "He created an app that helps people manage their finances."
+    ],
+    "collocations": [
+      "create opportunities",
+      "create content",
+      "co-create",
+      "create awareness"
+    ],
+    "synonyms": [
+      "make",
+      "produce",
+      "generate",
+      "develop",
+      "invent"
+    ],
+    "antonyms": [
+      "destroy",
+      "demolish",
+      "eliminate"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "develop",
+    "phonetic": "/dɪˈvel.əp/",
+    "definitionEn": "to grow or cause to grow and become more mature, advanced, or elaborate",
+    "definitionCn": "发展；开发；培养",
+    "examples": [
+      "She developed a new strategy to boost sales.",
+      "Children develop language skills rapidly in their early years.",
+      "The company plans to develop a new product line."
+    ],
+    "collocations": [
+      "develop skills",
+      "develop a plan",
+      "rapidly develop",
+      "develop software"
+    ],
+    "synonyms": [
+      "grow",
+      "advance",
+      "progress",
+      "improve",
+      "cultivate"
+    ],
+    "antonyms": [
+      "decline",
+      "deteriorate",
+      "regress"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "achieve",
+    "phonetic": "/əˈtʃiːv/",
+    "definitionEn": "to successfully bring about or reach a desired objective by effort",
+    "definitionCn": "实现；达到；取得",
+    "examples": [
+      "She worked hard to achieve her dream of becoming a doctor.",
+      "He achieved excellent results in his final exams.",
+      "The team achieved their target ahead of schedule."
+    ],
+    "collocations": [
+      "achieve a goal",
+      "achieve success",
+      "high achiever",
+      "achieve results"
+    ],
+    "synonyms": [
+      "accomplish",
+      "attain",
+      "reach",
+      "realize",
+      "fulfill"
+    ],
+    "antonyms": [
+      "fail",
+      "miss",
+      "fall short"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "significant",
+    "phonetic": "/sɪɡˈnɪf.ɪ.kənt/",
+    "definitionEn": "sufficiently great or important to be worthy of attention; noteworthy",
+    "definitionCn": "重要的；有意义的；显著的",
+    "examples": [
+      "There was a significant improvement in her performance.",
+      "This discovery is significant for modern medicine.",
+      "He made a significant contribution to the field of science."
+    ],
+    "collocations": [
+      "significant change",
+      "highly significant",
+      "statistically significant",
+      "significant impact"
+    ],
+    "synonyms": [
+      "notable",
+      "important",
+      "substantial",
+      "considerable",
+      "meaningful"
+    ],
+    "antonyms": [
+      "insignificant",
+      "minor",
+      "trivial",
+      "negligible"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "opportunity",
+    "phonetic": "/ˌɒp.əˈtjuː.nɪ.ti/",
+    "definitionEn": "a set of circumstances that makes it possible to do something",
+    "definitionCn": "机会；良机",
+    "examples": [
+      "She took every opportunity to improve her English.",
+      "This job is a great opportunity for career growth.",
+      "He missed the opportunity to apologize and regretted it."
+    ],
+    "collocations": [
+      "career opportunity",
+      "job opportunity",
+      "miss an opportunity",
+      "seize an opportunity"
+    ],
+    "synonyms": [
+      "chance",
+      "opening",
+      "occasion",
+      "possibility"
+    ],
+    "antonyms": [
+      "obstacle",
+      "barrier",
+      "setback"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "challenge",
+    "phonetic": "/ˈtʃæl.ɪndʒ/",
+    "definitionEn": "a task or situation that tests someone's abilities",
+    "definitionCn": "挑战；难题",
+    "examples": [
+      "Learning a new language is a big challenge.",
+      "She accepted the challenge and succeeded.",
+      "The company faces many challenges in the global market."
+    ],
+    "collocations": [
+      "face a challenge",
+      "overcome a challenge",
+      "major challenge",
+      "challenge yourself"
+    ],
+    "synonyms": [
+      "difficulty",
+      "obstacle",
+      "test",
+      "trial",
+      "hurdle"
+    ],
+    "antonyms": [
+      "ease",
+      "simplicity"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "success",
+    "phonetic": "/səkˈses/",
+    "definitionEn": "the accomplishment of an aim or purpose",
+    "definitionCn": "成功；成就",
+    "examples": [
+      "Her success was the result of years of hard work.",
+      "The event was a huge success and everyone enjoyed it.",
+      "He attributed his success to his supportive family."
+    ],
+    "collocations": [
+      "great success",
+      "key to success",
+      "success story",
+      "achieve success"
+    ],
+    "synonyms": [
+      "achievement",
+      "accomplishment",
+      "triumph",
+      "victory"
+    ],
+    "antonyms": [
+      "failure",
+      "defeat",
+      "disaster"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "knowledge",
+    "phonetic": "/ˈnɒl.ɪdʒ/",
+    "definitionEn": "facts, information, and skills acquired through experience or education",
+    "definitionCn": "知识；了解；认识",
+    "examples": [
+      "She has extensive knowledge of ancient history.",
+      "Knowledge is power — the more you know, the better you can act.",
+      "He applied his knowledge of chemistry in his new job."
+    ],
+    "collocations": [
+      "general knowledge",
+      "knowledge base",
+      "prior knowledge",
+      "in-depth knowledge"
+    ],
+    "synonyms": [
+      "understanding",
+      "expertise",
+      "wisdom",
+      "learning",
+      "awareness"
+    ],
+    "antonyms": [
+      "ignorance",
+      "unawareness"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "decision",
+    "phonetic": "/dɪˈsɪʒ.ən/",
+    "definitionEn": "a conclusion or resolution reached after consideration",
+    "definitionCn": "决定；决策；决断",
+    "examples": [
+      "She made the difficult decision to leave her job.",
+      "He regretted the decision he made in anger.",
+      "They reached a decision after a long discussion."
+    ],
+    "collocations": [
+      "make a decision",
+      "final decision",
+      "major decision",
+      "decision making"
+    ],
+    "synonyms": [
+      "choice",
+      "conclusion",
+      "resolution",
+      "determination"
+    ],
+    "antonyms": [
+      "indecision",
+      "hesitation"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "environment",
+    "phonetic": "/ɪnˈvaɪ.rən.mənt/",
+    "definitionEn": "the natural world, or the conditions affecting people or organisms",
+    "definitionCn": "环境；自然环境",
+    "examples": [
+      "We must protect the environment for future generations.",
+      "The working environment greatly affects employee productivity.",
+      "She studied environmental science at university."
+    ],
+    "collocations": [
+      "natural environment",
+      "work environment",
+      "protect the environment",
+      "environmental impact"
+    ],
+    "synonyms": [
+      "surroundings",
+      "habitat",
+      "setting",
+      "ecosystem"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "language",
+    "phonetic": "/ˈlæŋ.ɡwɪdʒ/",
+    "definitionEn": "the method of human communication, either spoken or written",
+    "definitionCn": "语言；语言能力",
+    "examples": [
+      "She speaks five languages fluently.",
+      "English is the most widely spoken language in the world.",
+      "Learning a new language opens many doors in life."
+    ],
+    "collocations": [
+      "sign language",
+      "body language",
+      "foreign language",
+      "programming language"
+    ],
+    "synonyms": [
+      "tongue",
+      "speech",
+      "dialect",
+      "idiom"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "culture",
+    "phonetic": "/ˈkʌl.tʃər/",
+    "definitionEn": "the arts, customs, and beliefs of a particular society or group",
+    "definitionCn": "文化；文明；文化素养",
+    "examples": [
+      "China has a rich culture spanning thousands of years.",
+      "She enjoyed learning about different cultures during her travels.",
+      "The company has a strong culture of innovation."
+    ],
+    "collocations": [
+      "pop culture",
+      "company culture",
+      "cultural exchange",
+      "cultural heritage"
+    ],
+    "synonyms": [
+      "civilization",
+      "society",
+      "tradition",
+      "heritage"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "technology",
+    "phonetic": "/tekˈnɒl.ə.dʒi/",
+    "definitionEn": "the application of scientific knowledge for practical purposes",
+    "definitionCn": "技术；科技",
+    "examples": [
+      "Modern technology has transformed everyday life.",
+      "She works in the technology sector as a software engineer.",
+      "Technology can be both a solution and a source of new problems."
+    ],
+    "collocations": [
+      "information technology",
+      "cutting-edge technology",
+      "technology company",
+      "advance technology"
+    ],
+    "synonyms": [
+      "technique",
+      "engineering",
+      "innovation",
+      "science"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "relationship",
+    "phonetic": "/rɪˈleɪ.ʃən.ʃɪp/",
+    "definitionEn": "the way in which two or more people or things are connected",
+    "definitionCn": "关系；联系",
+    "examples": [
+      "Trust is the foundation of any healthy relationship.",
+      "She has a good relationship with her colleagues.",
+      "The relationship between diet and health is well established."
+    ],
+    "collocations": [
+      "romantic relationship",
+      "business relationship",
+      "build a relationship",
+      "close relationship"
+    ],
+    "synonyms": [
+      "connection",
+      "bond",
+      "association",
+      "link"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "community",
+    "phonetic": "/kəˈmjuː.nɪ.ti/",
+    "definitionEn": "a group of people living in the same place or having a particular characteristic in common",
+    "definitionCn": "社区；团体；共同体",
+    "examples": [
+      "She volunteers for community projects on weekends.",
+      "The community came together to support flood victims.",
+      "Online communities can provide a sense of belonging."
+    ],
+    "collocations": [
+      "local community",
+      "community center",
+      "online community",
+      "community service"
+    ],
+    "synonyms": [
+      "society",
+      "neighborhood",
+      "group",
+      "collective"
+    ],
+    "antonyms": [
+      "individual"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "future",
+    "phonetic": "/ˈfjuː.tʃər/",
+    "definitionEn": "a period of time that will come after the present moment",
+    "definitionCn": "未来；将来",
+    "examples": [
+      "She is optimistic about the future.",
+      "Planning for the future is an important life skill.",
+      "No one can predict what the future holds."
+    ],
+    "collocations": [
+      "near future",
+      "in the future",
+      "future plans",
+      "bright future"
+    ],
+    "synonyms": [
+      "tomorrow",
+      "prospect",
+      "outlook"
+    ],
+    "antonyms": [
+      "past",
+      "history"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "research",
+    "phonetic": "/rɪˈsɜːtʃ/",
+    "definitionEn": "the systematic investigation into and study of materials to establish facts",
+    "definitionCn": "研究；调查",
+    "examples": [
+      "She is conducting research on renewable energy sources.",
+      "The university has invested heavily in medical research.",
+      "He spent hours doing research before writing his report."
+    ],
+    "collocations": [
+      "market research",
+      "research paper",
+      "conduct research",
+      "research findings"
+    ],
+    "synonyms": [
+      "investigation",
+      "study",
+      "inquiry",
+      "analysis",
+      "exploration"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "health",
+    "phonetic": "/helθ/",
+    "definitionEn": "the state of being free from illness or injury",
+    "definitionCn": "健康；卫生",
+    "examples": [
+      "Good health is essential for living a happy life.",
+      "She prioritizes her mental health as much as her physical health.",
+      "Regular exercise is crucial for maintaining good health."
+    ],
+    "collocations": [
+      "mental health",
+      "public health",
+      "health care",
+      "good health"
+    ],
+    "synonyms": [
+      "wellness",
+      "fitness",
+      "well-being",
+      "vitality"
+    ],
+    "antonyms": [
+      "illness",
+      "sickness",
+      "disease"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "politics",
+    "phonetic": "/ˈpɒl.ɪ.tɪks/",
+    "definitionEn": "the activities associated with the governance of a country or area",
+    "definitionCn": "政治；政治学",
+    "examples": [
+      "She has been interested in politics since high school.",
+      "Politics can be a divisive topic at dinner tables.",
+      "He decided to enter politics to serve his community."
+    ],
+    "collocations": [
+      "office politics",
+      "local politics",
+      "international politics",
+      "political party"
+    ],
+    "synonyms": [
+      "government",
+      "statecraft",
+      "affairs",
+      "policy"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "economy",
+    "phonetic": "/ɪˈkɒn.ə.mi/",
+    "definitionEn": "the system of production, distribution, and consumption of goods and services in a country",
+    "definitionCn": "经济；经济体",
+    "examples": [
+      "The economy grew by 3% last year.",
+      "A strong economy benefits all citizens.",
+      "He studied economics to better understand global trade."
+    ],
+    "collocations": [
+      "global economy",
+      "economy class",
+      "market economy",
+      "boost the economy"
+    ],
+    "synonyms": [
+      "financial system",
+      "market",
+      "commerce",
+      "trade"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "science",
+    "phonetic": "/ˈsaɪ.əns/",
+    "definitionEn": "the intellectual and practical activity of studying the structure and behavior of the physical world through observation and experiment",
+    "definitionCn": "科学；自然科学",
+    "examples": [
+      "She is passionate about science and hopes to become a researcher.",
+      "Modern science has helped us understand diseases better.",
+      "Science and technology go hand in hand."
+    ],
+    "collocations": [
+      "science fiction",
+      "natural science",
+      "science lab",
+      "computer science"
+    ],
+    "synonyms": [
+      "knowledge",
+      "study",
+      "discipline"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "education",
+    "phonetic": "/ˌed.jʊˈkeɪ.ʃən/",
+    "definitionEn": "the process of receiving or giving systematic instruction, especially at a school or university",
+    "definitionCn": "教育；培训",
+    "examples": [
+      "Education is the foundation of a prosperous society.",
+      "She received a high-quality education at a top university.",
+      "Access to education should be a right for every child."
+    ],
+    "collocations": [
+      "higher education",
+      "early education",
+      "education system",
+      "vocational education"
+    ],
+    "synonyms": [
+      "schooling",
+      "learning",
+      "training",
+      "instruction"
+    ],
+    "antonyms": [
+      "ignorance"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "nature",
+    "phonetic": "/ˈneɪ.tʃər/",
+    "definitionEn": "the phenomena of the physical world, including plants, animals, and the landscape",
+    "definitionCn": "自然；大自然；本性",
+    "examples": [
+      "She finds peace in nature and goes hiking every weekend.",
+      "Humans must learn to live in harmony with nature.",
+      "The nature documentary showed incredible footage of wild animals."
+    ],
+    "collocations": [
+      "nature reserve",
+      "human nature",
+      "by nature",
+      "nature lover"
+    ],
+    "synonyms": [
+      "environment",
+      "wilderness",
+      "outdoors",
+      "character"
+    ],
+    "antonyms": [
+      "artifice",
+      "civilization",
+      "nurture"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "power",
+    "phonetic": "/ˈpaʊ.ər/",
+    "definitionEn": "the ability or capacity to do something; political or social authority",
+    "definitionCn": "力量；权力；能量",
+    "examples": [
+      "She believes that education is the greatest power.",
+      "The president holds significant power in the government.",
+      "Solar power is a clean and renewable energy source."
+    ],
+    "collocations": [
+      "power supply",
+      "brain power",
+      "man power",
+      "power plant"
+    ],
+    "synonyms": [
+      "strength",
+      "force",
+      "authority",
+      "control",
+      "energy"
+    ],
+    "antonyms": [
+      "weakness",
+      "powerlessness",
+      "inability"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "society",
+    "phonetic": "/səˈsaɪ.ɪ.ti/",
+    "definitionEn": "the aggregate of people living together in a more or less ordered community",
+    "definitionCn": "社会；社团",
+    "examples": [
+      "Technology has transformed modern society rapidly.",
+      "Every member of society has rights and responsibilities.",
+      "She studies how poverty affects different levels of society."
+    ],
+    "collocations": [
+      "civil society",
+      "modern society",
+      "society at large",
+      "high society"
+    ],
+    "synonyms": [
+      "community",
+      "civilization",
+      "public",
+      "culture"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "business",
+    "phonetic": "/ˈbɪz.nɪs/",
+    "definitionEn": "the practice of making one's living by engaging in commerce or trade",
+    "definitionCn": "商业；生意；企业",
+    "examples": [
+      "She started her own business at the age of 25.",
+      "He has many years of business experience.",
+      "The business grew rapidly in its first year."
+    ],
+    "collocations": [
+      "small business",
+      "business plan",
+      "do business",
+      "business trip"
+    ],
+    "synonyms": [
+      "commerce",
+      "trade",
+      "enterprise",
+      "company",
+      "firm"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "government",
+    "phonetic": "/ˈɡʌv.ən.mənt/",
+    "definitionEn": "the group of people with authority to govern a country or state",
+    "definitionCn": "政府；政权",
+    "examples": [
+      "The government announced new policies to reduce unemployment.",
+      "She works for the local government as a policy advisor.",
+      "Citizens expect the government to protect their interests."
+    ],
+    "collocations": [
+      "local government",
+      "federal government",
+      "government policy",
+      "government official"
+    ],
+    "synonyms": [
+      "administration",
+      "authority",
+      "state",
+      "leadership"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "project",
+    "phonetic": "/ˈprɒdʒ.ekt/",
+    "definitionEn": "an individual or collaborative enterprise that is carefully planned and designed to achieve a particular aim",
+    "definitionCn": "项目；工程；计划",
+    "examples": [
+      "She is leading a major project at her company.",
+      "The school project required weeks of research and effort.",
+      "The construction project was completed ahead of schedule."
+    ],
+    "collocations": [
+      "project management",
+      "research project",
+      "work on a project",
+      "project deadline"
+    ],
+    "synonyms": [
+      "plan",
+      "scheme",
+      "undertaking",
+      "initiative",
+      "venture"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "improve",
+    "phonetic": "/ɪmˈpruːv/",
+    "definitionEn": "to make or become better",
+    "definitionCn": "改善；改进；提高",
+    "examples": [
+      "She is working hard to improve her writing skills.",
+      "The new software significantly improved productivity.",
+      "He improved his health by exercising and eating well."
+    ],
+    "collocations": [
+      "improve performance",
+      "continuous improvement",
+      "improve quality",
+      "room to improve"
+    ],
+    "synonyms": [
+      "enhance",
+      "better",
+      "develop",
+      "upgrade",
+      "refine"
+    ],
+    "antonyms": [
+      "worsen",
+      "deteriorate",
+      "decline"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "process",
+    "phonetic": "/ˈprəʊ.ses/",
+    "definitionEn": "a series of actions or steps taken in order to achieve a particular end",
+    "definitionCn": "过程；程序；处理",
+    "examples": [
+      "The hiring process takes several weeks to complete.",
+      "She explained the process of making homemade bread.",
+      "Learning a language is a long and gradual process."
+    ],
+    "collocations": [
+      "decision process",
+      "manufacturing process",
+      "due process",
+      "thought process"
+    ],
+    "synonyms": [
+      "procedure",
+      "method",
+      "system",
+      "operation"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "result",
+    "phonetic": "/rɪˈzʌlt/",
+    "definitionEn": "a consequence, effect, or outcome of something",
+    "definitionCn": "结果；成果；后果",
+    "examples": [
+      "The exam results will be published next week.",
+      "Hard work usually produces good results.",
+      "As a result of the storm, many roads were flooded."
+    ],
+    "collocations": [
+      "end result",
+      "test result",
+      "as a result",
+      "final result"
+    ],
+    "synonyms": [
+      "outcome",
+      "consequence",
+      "effect",
+      "product",
+      "conclusion"
+    ],
+    "antonyms": [
+      "cause",
+      "reason",
+      "source"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "system",
+    "phonetic": "/ˈsɪs.təm/",
+    "definitionEn": "a set of things working together as parts of a mechanism or an interconnecting network",
+    "definitionCn": "系统；体系；制度",
+    "examples": [
+      "She learned how to use the new accounting system.",
+      "The education system needs significant reform.",
+      "The solar system contains eight planets."
+    ],
+    "collocations": [
+      "operating system",
+      "school system",
+      "health system",
+      "nervous system"
+    ],
+    "synonyms": [
+      "framework",
+      "structure",
+      "organization",
+      "network",
+      "method"
+    ],
+    "antonyms": [
+      "chaos",
+      "disorder"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "service",
+    "phonetic": "/ˈsɜː.vɪs/",
+    "definitionEn": "the action of helping or doing work for someone",
+    "definitionCn": "服务；服务业",
+    "examples": [
+      "The restaurant is known for its excellent service.",
+      "She worked in customer service for three years.",
+      "Public services such as transport and healthcare are vital."
+    ],
+    "collocations": [
+      "customer service",
+      "public service",
+      "self service",
+      "service industry"
+    ],
+    "synonyms": [
+      "assistance",
+      "support",
+      "help",
+      "aid"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "include",
+    "phonetic": "/ɪnˈkluːd/",
+    "definitionEn": "to have as part of a whole; to make part of a group",
+    "definitionCn": "包括；包含；包括在内",
+    "examples": [
+      "The price includes breakfast and dinner.",
+      "Please include your contact details in the application.",
+      "The team includes members from five different countries."
+    ],
+    "collocations": [
+      "include in",
+      "include among",
+      "not included",
+      "fully included"
+    ],
+    "synonyms": [
+      "contain",
+      "incorporate",
+      "encompass",
+      "cover",
+      "involve"
+    ],
+    "antonyms": [
+      "exclude",
+      "omit",
+      "leave out"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "consider",
+    "phonetic": "/kənˈsɪd.ər/",
+    "definitionEn": "to think carefully about something before making a decision",
+    "definitionCn": "考虑；认为；体谅",
+    "examples": [
+      "She considered all her options before accepting the job offer.",
+      "Please consider the feelings of others when you speak.",
+      "He is considered one of the best coaches in the country."
+    ],
+    "collocations": [
+      "consider carefully",
+      "consider an option",
+      "all things considered",
+      "widely considered"
+    ],
+    "synonyms": [
+      "think about",
+      "reflect on",
+      "contemplate",
+      "ponder",
+      "weigh"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook",
+      "dismiss"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "provide",
+    "phonetic": "/prəˈvaɪd/",
+    "definitionEn": "to make available for use; to supply someone with something",
+    "definitionCn": "提供；供给；规定",
+    "examples": [
+      "The company provides health insurance to all employees.",
+      "Parents are responsible for providing for their children.",
+      "The hotel provides a shuttle service to the airport."
+    ],
+    "collocations": [
+      "provide support",
+      "provide access",
+      "provide services",
+      "provide information"
+    ],
+    "synonyms": [
+      "supply",
+      "offer",
+      "give",
+      "furnish",
+      "deliver"
+    ],
+    "antonyms": [
+      "withhold",
+      "deny",
+      "deprive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "support",
+    "phonetic": "/səˈpɔːt/",
+    "definitionEn": "to give assistance, encouragement, or approval to someone",
+    "definitionCn": "支持；支撑；援助",
+    "examples": [
+      "Her family gave her full support during difficult times.",
+      "The charity supports thousands of children in need.",
+      "He expressed support for the new environmental policy."
+    ],
+    "collocations": [
+      "emotional support",
+      "technical support",
+      "lend support",
+      "support group"
+    ],
+    "synonyms": [
+      "assist",
+      "help",
+      "back",
+      "encourage",
+      "sustain"
+    ],
+    "antonyms": [
+      "oppose",
+      "hinder",
+      "undermine",
+      "abandon"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "require",
+    "phonetic": "/rɪˈkwaɪər/",
+    "definitionEn": "to need something or make something necessary",
+    "definitionCn": "需要；要求；规定",
+    "examples": [
+      "This job requires excellent communication skills.",
+      "The recipe requires three cups of flour.",
+      "Working abroad may require you to learn a new language."
+    ],
+    "collocations": [
+      "require attention",
+      "as required",
+      "legally required",
+      "require approval"
+    ],
+    "synonyms": [
+      "need",
+      "demand",
+      "necessitate",
+      "call for"
+    ],
+    "antonyms": [
+      "provide",
+      "supply"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "believe",
+    "phonetic": "/bɪˈliːv/",
+    "definitionEn": "to accept something as true or feel sure of the truth of something",
+    "definitionCn": "相信；认为；信仰",
+    "examples": [
+      "She believes that hard work always pays off.",
+      "He couldn't believe his eyes when he saw the results.",
+      "Do you believe in the power of positive thinking?"
+    ],
+    "collocations": [
+      "believe in yourself",
+      "hard to believe",
+      "widely believed",
+      "believe it or not"
+    ],
+    "synonyms": [
+      "trust",
+      "think",
+      "accept",
+      "feel sure",
+      "suppose"
+    ],
+    "antonyms": [
+      "doubt",
+      "disbelieve",
+      "distrust"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "possible",
+    "phonetic": "/ˈpɒs.ɪ.bəl/",
+    "definitionEn": "able to be done or achieved; within the capacity of someone to accomplish",
+    "definitionCn": "可能的；可行的",
+    "examples": [
+      "Is it possible to finish the report by tomorrow?",
+      "She made everything possible through her determination.",
+      "The doctor said a full recovery was possible."
+    ],
+    "collocations": [
+      "as soon as possible",
+      "make possible",
+      "if possible",
+      "barely possible"
+    ],
+    "synonyms": [
+      "feasible",
+      "achievable",
+      "doable",
+      "viable",
+      "potential"
+    ],
+    "antonyms": [
+      "impossible",
+      "unachievable",
+      "unfeasible"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "need",
+    "phonetic": "/niːd/",
+    "definitionEn": "to require something because it is essential or very important",
+    "definitionCn": "需要；必须；需求",
+    "examples": [
+      "She needs more time to complete the assignment.",
+      "Children need love and security to thrive.",
+      "We need to discuss the budget before the meeting."
+    ],
+    "collocations": [
+      "in need",
+      "need for",
+      "basic needs",
+      "feel the need"
+    ],
+    "synonyms": [
+      "require",
+      "want",
+      "demand",
+      "necessity"
+    ],
+    "antonyms": [
+      "have",
+      "possess"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "use",
+    "phonetic": "/juːz/",
+    "definitionEn": "to take, hold, or deploy something as a means of accomplishing something",
+    "definitionCn": "使用；利用；用途",
+    "examples": [
+      "She uses public transport to get to work.",
+      "He knows how to use advanced computer software.",
+      "Can I use your phone for a moment?"
+    ],
+    "collocations": [
+      "make use of",
+      "use up",
+      "good use",
+      "end use"
+    ],
+    "synonyms": [
+      "employ",
+      "utilize",
+      "apply",
+      "operate"
+    ],
+    "antonyms": [
+      "misuse",
+      "ignore",
+      "waste"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "grow",
+    "phonetic": "/ɡrəʊ/",
+    "definitionEn": "to increase in size, number, or degree; to develop over time",
+    "definitionCn": "增长；生长；成长",
+    "examples": [
+      "The company grew by 50% in just two years.",
+      "She grew up in a small town near the coast.",
+      "Children grow very fast in their first few years."
+    ],
+    "collocations": [
+      "grow up",
+      "grow old",
+      "fast growing",
+      "grow apart"
+    ],
+    "synonyms": [
+      "expand",
+      "increase",
+      "develop",
+      "mature",
+      "evolve"
+    ],
+    "antonyms": [
+      "shrink",
+      "decline",
+      "decrease"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "build",
+    "phonetic": "/bɪld/",
+    "definitionEn": "to construct by putting parts or material together",
+    "definitionCn": "建造；建立；构建",
+    "examples": [
+      "They built a new library in the town center.",
+      "She wants to build a career in journalism.",
+      "It takes years to build trust with someone."
+    ],
+    "collocations": [
+      "build up",
+      "build on",
+      "build a relationship",
+      "body build"
+    ],
+    "synonyms": [
+      "construct",
+      "create",
+      "establish",
+      "develop",
+      "erect"
+    ],
+    "antonyms": [
+      "demolish",
+      "destroy",
+      "tear down"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "follow",
+    "phonetic": "/ˈfɒl.əʊ/",
+    "definitionEn": "to go or come after a person or thing proceeding ahead",
+    "definitionCn": "跟随；遵循；关注",
+    "examples": [
+      "Follow the signs to find the nearest exit.",
+      "She followed his advice and found a better job.",
+      "He asked his followers to stay positive online."
+    ],
+    "collocations": [
+      "follow up",
+      "follow through",
+      "follow the rules",
+      "hard to follow"
+    ],
+    "synonyms": [
+      "trail",
+      "track",
+      "accompany",
+      "obey",
+      "pursue"
+    ],
+    "antonyms": [
+      "lead",
+      "precede",
+      "ignore"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "move",
+    "phonetic": "/muːv/",
+    "definitionEn": "to go in a specified direction or manner; to change one's place of residence",
+    "definitionCn": "移动；搬家；感动",
+    "examples": [
+      "She moved to a new apartment last month.",
+      "He was deeply moved by the story of the orphan.",
+      "The chess player made a brilliant move."
+    ],
+    "collocations": [
+      "move on",
+      "move out",
+      "make a move",
+      "move forward"
+    ],
+    "synonyms": [
+      "go",
+      "travel",
+      "shift",
+      "relocate",
+      "transfer"
+    ],
+    "antonyms": [
+      "stop",
+      "stay",
+      "remain"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "write",
+    "phonetic": "/raɪt/",
+    "definitionEn": "to mark letters, words, or other symbols on a surface with a pen or pencil",
+    "definitionCn": "写；写作；书写",
+    "examples": [
+      "She writes in her journal every night before bed.",
+      "He wrote a heartfelt letter to his old teacher.",
+      "The student was asked to write an essay on climate change."
+    ],
+    "collocations": [
+      "write down",
+      "write up",
+      "ghost write",
+      "hand write"
+    ],
+    "synonyms": [
+      "compose",
+      "draft",
+      "author",
+      "pen",
+      "inscribe"
+    ],
+    "antonyms": [
+      "erase",
+      "delete"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "read",
+    "phonetic": "/riːd/",
+    "definitionEn": "to look at and comprehend the meaning of written or printed matter",
+    "definitionCn": "读；阅读；看",
+    "examples": [
+      "She reads at least one book per month.",
+      "He reads the newspaper every morning over breakfast.",
+      "Children who read regularly tend to have larger vocabularies."
+    ],
+    "collocations": [
+      "read aloud",
+      "read between the lines",
+      "read out",
+      "speed read"
+    ],
+    "synonyms": [
+      "peruse",
+      "study",
+      "scan",
+      "browse"
+    ],
+    "antonyms": [
+      "write"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "point",
+    "phonetic": "/pɔɪnt/",
+    "definitionEn": "a particular spot, place, or position; the main idea or purpose of something",
+    "definitionCn": "要点；观点；尖端；得分",
+    "examples": [
+      "She made an excellent point during the debate.",
+      "The train station is the starting point of the tour.",
+      "He scored the winning point in the final seconds."
+    ],
+    "collocations": [
+      "turning point",
+      "starting point",
+      "make a point",
+      "point of view"
+    ],
+    "synonyms": [
+      "purpose",
+      "idea",
+      "tip",
+      "spot",
+      "score"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "interest",
+    "phonetic": "/ˈɪn.trəst/",
+    "definitionEn": "the feeling of wanting to know or learn about something; money paid for borrowing",
+    "definitionCn": "兴趣；利益；利息",
+    "examples": [
+      "She has a keen interest in astronomy.",
+      "The bank charges high interest on loans.",
+      "He showed great interest in the new project."
+    ],
+    "collocations": [
+      "take interest",
+      "interest rate",
+      "public interest",
+      "conflict of interest"
+    ],
+    "synonyms": [
+      "curiosity",
+      "enthusiasm",
+      "concern",
+      "stake"
+    ],
+    "antonyms": [
+      "disinterest",
+      "boredom",
+      "indifference"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "real",
+    "phonetic": "/rɪəl/",
+    "definitionEn": "actually existing as a thing or occurring in fact; not imagined or supposed",
+    "definitionCn": "真实的；现实的；实际的",
+    "examples": [
+      "The danger was very real and could not be ignored.",
+      "She couldn't tell the difference between the real and fake diamond.",
+      "He finally understood what real friendship means."
+    ],
+    "collocations": [
+      "real estate",
+      "real life",
+      "real time",
+      "for real"
+    ],
+    "synonyms": [
+      "actual",
+      "genuine",
+      "true",
+      "authentic",
+      "factual"
+    ],
+    "antonyms": [
+      "fake",
+      "imaginary",
+      "unreal",
+      "fictitious"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "strong",
+    "phonetic": "/strɒŋ/",
+    "definitionEn": "having the power to move heavy weights or perform physically demanding tasks",
+    "definitionCn": "强壮的；强烈的；坚固的",
+    "examples": [
+      "You need to be strong both physically and mentally.",
+      "She has a strong desire to succeed in her field.",
+      "The team had a strong performance in the championship."
+    ],
+    "collocations": [
+      "strong will",
+      "strong point",
+      "grow strong",
+      "strong evidence"
+    ],
+    "synonyms": [
+      "powerful",
+      "robust",
+      "muscular",
+      "intense",
+      "firm"
+    ],
+    "antonyms": [
+      "weak",
+      "fragile",
+      "feeble",
+      "frail"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "special",
+    "phonetic": "/ˈspeʃ.əl/",
+    "definitionEn": "better, greater, or otherwise different from what is usual",
+    "definitionCn": "特别的；特殊的",
+    "examples": [
+      "She prepared a special meal for his birthday.",
+      "This occasion is very special to the whole family.",
+      "He has a special talent for solving complex problems."
+    ],
+    "collocations": [
+      "special occasion",
+      "special offer",
+      "special edition",
+      "nothing special"
+    ],
+    "synonyms": [
+      "unique",
+      "exceptional",
+      "extraordinary",
+      "particular"
+    ],
+    "antonyms": [
+      "ordinary",
+      "common",
+      "regular",
+      "typical"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "local",
+    "phonetic": "/ˈləʊ.kəl/",
+    "definitionEn": "belonging or relating to a particular area or neighborhood",
+    "definitionCn": "当地的；地方性的",
+    "examples": [
+      "She always shops at the local market on Saturdays.",
+      "The local community organized a cleanup day.",
+      "He supports local businesses rather than big chains."
+    ],
+    "collocations": [
+      "local government",
+      "local news",
+      "local business",
+      "local community"
+    ],
+    "synonyms": [
+      "regional",
+      "nearby",
+      "community",
+      "district"
+    ],
+    "antonyms": [
+      "national",
+      "global",
+      "international",
+      "foreign"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "personal",
+    "phonetic": "/ˈpɜː.sən.əl/",
+    "definitionEn": "of, affecting, or belonging to a particular person rather than anyone else",
+    "definitionCn": "个人的；私人的",
+    "examples": [
+      "She keeps her personal and professional life separate.",
+      "He takes great pride in his personal appearance.",
+      "This is a very personal decision that only you can make."
+    ],
+    "collocations": [
+      "personal information",
+      "personal space",
+      "personal trainer",
+      "personal development"
+    ],
+    "synonyms": [
+      "private",
+      "individual",
+      "intimate",
+      "subjective"
+    ],
+    "antonyms": [
+      "public",
+      "general",
+      "impersonal"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "national",
+    "phonetic": "/ˈnæʃ.ən.əl/",
+    "definitionEn": "of or relating to a nation; common to a whole nation",
+    "definitionCn": "国家的；全国的",
+    "examples": [
+      "The national anthem was played at the opening ceremony.",
+      "She is a national champion in swimming.",
+      "The government introduced a national health insurance plan."
+    ],
+    "collocations": [
+      "national park",
+      "national security",
+      "national holiday",
+      "national team"
+    ],
+    "synonyms": [
+      "federal",
+      "state",
+      "country-wide",
+      "domestic"
+    ],
+    "antonyms": [
+      "local",
+      "regional",
+      "international",
+      "foreign"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "sense",
+    "phonetic": "/sens/",
+    "definitionEn": "a faculty by which the body perceives an external stimulus; a feeling that something is the case",
+    "definitionCn": "感觉；意义；判断力",
+    "examples": [
+      "She has a great sense of humor that brightens the room.",
+      "The sentence doesn't make any sense to me.",
+      "He has a strong sense of justice and always stands up for others."
+    ],
+    "collocations": [
+      "make sense",
+      "sense of humor",
+      "common sense",
+      "sixth sense"
+    ],
+    "synonyms": [
+      "feeling",
+      "sensation",
+      "perception",
+      "meaning",
+      "logic"
+    ],
+    "antonyms": [
+      "nonsense"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "pay",
+    "phonetic": "/peɪ/",
+    "definitionEn": "to give money in exchange for goods or services; to give what is owed",
+    "definitionCn": "支付；付款；工资",
+    "examples": [
+      "She forgot to pay her electricity bill this month.",
+      "He gets paid every two weeks.",
+      "It pays to be prepared for job interviews."
+    ],
+    "collocations": [
+      "pay attention",
+      "pay off",
+      "overpay",
+      "pay rise"
+    ],
+    "synonyms": [
+      "compensate",
+      "remunerate",
+      "settle",
+      "reimburse"
+    ],
+    "antonyms": [
+      "receive",
+      "earn"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "turn",
+    "phonetic": "/tɜːn/",
+    "definitionEn": "to move in a circular direction; to change direction or condition",
+    "definitionCn": "转动；转弯；轮流",
+    "examples": [
+      "Turn left at the traffic lights.",
+      "Her dream finally turned into reality.",
+      "It's your turn to choose where to eat tonight."
+    ],
+    "collocations": [
+      "turn around",
+      "turn down",
+      "turn on",
+      "take turns"
+    ],
+    "synonyms": [
+      "rotate",
+      "spin",
+      "change",
+      "transform"
+    ],
+    "antonyms": [
+      "stay",
+      "remain"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "keep",
+    "phonetic": "/kiːp/",
+    "definitionEn": "to have or retain possession of; to continue in a specified condition",
+    "definitionCn": "保持；保留；继续",
+    "examples": [
+      "She keeps a daily journal to track her thoughts.",
+      "Please keep the noise down in the library.",
+      "He promised to keep in touch with his old classmates."
+    ],
+    "collocations": [
+      "keep in mind",
+      "keep up",
+      "keep going",
+      "keep secret"
+    ],
+    "synonyms": [
+      "maintain",
+      "retain",
+      "preserve",
+      "hold",
+      "continue"
+    ],
+    "antonyms": [
+      "lose",
+      "discard",
+      "release",
+      "give up"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "bring",
+    "phonetic": "/brɪŋ/",
+    "definitionEn": "to carry, convey, lead, or cause to come with oneself to a place",
+    "definitionCn": "带来；拿来；引起",
+    "examples": [
+      "Please bring your passport to the appointment.",
+      "She brought flowers to cheer up her sick friend.",
+      "The new law will bring significant changes to the industry."
+    ],
+    "collocations": [
+      "bring up",
+      "bring about",
+      "bring together",
+      "bring back"
+    ],
+    "synonyms": [
+      "carry",
+      "take",
+      "deliver",
+      "fetch",
+      "produce"
+    ],
+    "antonyms": [
+      "take away",
+      "remove",
+      "leave"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "number",
+    "phonetic": "/ˈnʌm.bər/",
+    "definitionEn": "an arithmetical value representing a particular quantity",
+    "definitionCn": "数字；号码；数量",
+    "examples": [
+      "She memorized her new phone number quickly.",
+      "The number of students in the class is 30.",
+      "He always picks lucky numbers when buying a lottery ticket."
+    ],
+    "collocations": [
+      "phone number",
+      "number one",
+      "a number of",
+      "round number"
+    ],
+    "synonyms": [
+      "digit",
+      "figure",
+      "total",
+      "quantity",
+      "count"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "study",
+    "phonetic": "/ˈstʌd.i/",
+    "definitionEn": "to devote time and attention to acquiring knowledge on a subject",
+    "definitionCn": "学习；研究；书房",
+    "examples": [
+      "She studies two hours every evening after dinner.",
+      "He is studying for his final exams next month.",
+      "A new study shows the benefits of regular exercise."
+    ],
+    "collocations": [
+      "case study",
+      "study group",
+      "study abroad",
+      "field of study"
+    ],
+    "synonyms": [
+      "learn",
+      "research",
+      "examine",
+      "investigate"
+    ],
+    "antonyms": [
+      "ignore",
+      "neglect"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "manage",
+    "phonetic": "/ˈmæn.ɪdʒ/",
+    "definitionEn": "to be in charge of and control a business, team, or situation",
+    "definitionCn": "管理；应付；设法做到",
+    "examples": [
+      "She manages a team of 20 people at her company.",
+      "He managed to finish the project despite the tight deadline.",
+      "Learning to manage stress is an important life skill."
+    ],
+    "collocations": [
+      "manage time",
+      "manage risk",
+      "project manager",
+      "manage expectations"
+    ],
+    "synonyms": [
+      "handle",
+      "control",
+      "oversee",
+      "direct",
+      "administer"
+    ],
+    "antonyms": [
+      "mismanage",
+      "neglect"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "approach",
+    "phonetic": "/əˈprəʊtʃ/",
+    "definitionEn": "to come near or nearer to someone or something; a way of dealing with a situation",
+    "definitionCn": "方法；接近；方式",
+    "examples": [
+      "She took a creative approach to solving the problem.",
+      "Winter is approaching and the days are getting shorter.",
+      "He approached the topic with caution and sensitivity."
+    ],
+    "collocations": [
+      "new approach",
+      "take an approach",
+      "approach to",
+      "different approach"
+    ],
+    "synonyms": [
+      "method",
+      "way",
+      "manner",
+      "technique",
+      "strategy"
+    ],
+    "antonyms": [
+      "retreat",
+      "avoid",
+      "withdraw"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "reflect",
+    "phonetic": "/rɪˈflekt/",
+    "definitionEn": "to think carefully about something; to show or express something",
+    "definitionCn": "反映；思考；反射",
+    "examples": [
+      "She took time to reflect on her past decisions.",
+      "The lake reflects the mountains beautifully.",
+      "His work reflects a deep understanding of human nature."
+    ],
+    "collocations": [
+      "reflect on",
+      "reflect light",
+      "reflect back",
+      "time to reflect"
+    ],
+    "synonyms": [
+      "ponder",
+      "contemplate",
+      "mirror",
+      "show",
+      "think"
+    ],
+    "antonyms": [
+      "ignore",
+      "rush",
+      "conceal"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "assume",
+    "phonetic": "/əˈsjuːm/",
+    "definitionEn": "to accept something to be true without question or proof",
+    "definitionCn": "假设；假定；承担",
+    "examples": [
+      "Don't assume you know the answer without checking.",
+      "She assumed responsibility for the project's outcome.",
+      "He assumed the role of team leader when the manager left."
+    ],
+    "collocations": [
+      "assume responsibility",
+      "safe to assume",
+      "it's assumed",
+      "assume a role"
+    ],
+    "synonyms": [
+      "presume",
+      "suppose",
+      "take for granted",
+      "hypothesize"
+    ],
+    "antonyms": [
+      "know",
+      "prove"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "entire",
+    "phonetic": "/ɪnˈtaɪər/",
+    "definitionEn": "whole; including every part or aspect",
+    "definitionCn": "全部的；整个的",
+    "examples": [
+      "She spent the entire day working on the report.",
+      "The entire team was proud of their achievement.",
+      "He read the entire book in one sitting."
+    ],
+    "collocations": [
+      "entire life",
+      "entire world",
+      "entire team",
+      "entire duration"
+    ],
+    "synonyms": [
+      "whole",
+      "complete",
+      "total",
+      "full",
+      "all"
+    ],
+    "antonyms": [
+      "partial",
+      "incomplete",
+      "part"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "focus",
+    "phonetic": "/ˈfəʊ.kəs/",
+    "definitionEn": "to pay particular attention to something; the center of interest or activity",
+    "definitionCn": "专注；焦点；重点",
+    "examples": [
+      "She needs to focus more on her studies.",
+      "The main focus of the presentation was cost reduction.",
+      "He could not focus because of the distractions around him."
+    ],
+    "collocations": [
+      "focus on",
+      "keep focus",
+      "in focus",
+      "shift focus"
+    ],
+    "synonyms": [
+      "concentrate",
+      "center",
+      "attend",
+      "emphasize"
+    ],
+    "antonyms": [
+      "distract",
+      "scatter",
+      "ignore"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "effort",
+    "phonetic": "/ˈef.ət/",
+    "definitionEn": "a vigorous or determined attempt; the exertion of physical or mental power",
+    "definitionCn": "努力；尽力；费力",
+    "examples": [
+      "She put a lot of effort into preparing for the presentation.",
+      "His effort was recognized and rewarded by management.",
+      "Success requires consistent effort over a long period."
+    ],
+    "collocations": [
+      "make an effort",
+      "joint effort",
+      "extra effort",
+      "team effort"
+    ],
+    "synonyms": [
+      "attempt",
+      "try",
+      "work",
+      "exertion",
+      "endeavor"
+    ],
+    "antonyms": [
+      "laziness",
+      "inaction",
+      "passivity"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "expect",
+    "phonetic": "/ɪkˈspekt/",
+    "definitionEn": "to regard something as likely to happen; to look forward to",
+    "definitionCn": "期待；预期；期望",
+    "examples": [
+      "We expect the results to be published by next week.",
+      "She expects a lot from herself and her team.",
+      "He didn't expect to receive such a warm welcome."
+    ],
+    "collocations": [
+      "expect from",
+      "as expected",
+      "beyond expectations",
+      "meet expectations"
+    ],
+    "synonyms": [
+      "anticipate",
+      "look forward to",
+      "predict",
+      "assume"
+    ],
+    "antonyms": [
+      "surprise",
+      "shock"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "explain",
+    "phonetic": "/ɪkˈspleɪn/",
+    "definitionEn": "to make something clear by describing it in more detail",
+    "definitionCn": "解释；说明；阐明",
+    "examples": [
+      "The teacher explained the concept clearly to the students.",
+      "She couldn't explain why she felt so anxious.",
+      "He explained the procedure step by step."
+    ],
+    "collocations": [
+      "explain clearly",
+      "explain in detail",
+      "hard to explain",
+      "explain away"
+    ],
+    "synonyms": [
+      "clarify",
+      "describe",
+      "illustrate",
+      "interpret",
+      "elaborate"
+    ],
+    "antonyms": [
+      "confuse",
+      "complicate",
+      "obscure"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "suggest",
+    "phonetic": "/səˈdʒest/",
+    "definitionEn": "to put forward an idea or plan for consideration",
+    "definitionCn": "建议；暗示；提示",
+    "examples": [
+      "She suggested trying a different approach to the problem.",
+      "The data suggests that exercise improves mental health.",
+      "He suggested they take a break and continue later."
+    ],
+    "collocations": [
+      "strongly suggest",
+      "suggest a solution",
+      "suggest that",
+      "as suggested"
+    ],
+    "synonyms": [
+      "propose",
+      "recommend",
+      "advise",
+      "hint",
+      "indicate"
+    ],
+    "antonyms": [
+      "oppose",
+      "reject",
+      "disagree"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "situation",
+    "phonetic": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+    "definitionEn": "a set of circumstances in which one finds oneself; a state of affairs",
+    "definitionCn": "情况；处境；形势",
+    "examples": [
+      "She handled the difficult situation with grace.",
+      "The situation in the region remains tense.",
+      "He found himself in an awkward situation at the party."
+    ],
+    "collocations": [
+      "current situation",
+      "difficult situation",
+      "assess the situation",
+      "win-win situation"
+    ],
+    "synonyms": [
+      "circumstance",
+      "condition",
+      "position",
+      "state"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "activity",
+    "phonetic": "/ækˈtɪv.ɪ.ti/",
+    "definitionEn": "the condition in which things are happening or being done",
+    "definitionCn": "活动；行为；积极性",
+    "examples": [
+      "Outdoor activities help children stay healthy.",
+      "The school offers a wide range of extracurricular activities.",
+      "Physical activity is essential for maintaining a healthy weight."
+    ],
+    "collocations": [
+      "outdoor activity",
+      "social activity",
+      "physical activity",
+      "activity center"
+    ],
+    "synonyms": [
+      "action",
+      "pursuit",
+      "exercise",
+      "endeavor"
+    ],
+    "antonyms": [
+      "inactivity",
+      "rest",
+      "idleness"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "member",
+    "phonetic": "/ˈmem.bər/",
+    "definitionEn": "a person or organization that belongs to a group",
+    "definitionCn": "成员；会员",
+    "examples": [
+      "She has been a member of the club for five years.",
+      "Every team member played a crucial role in the win.",
+      "He became a member of parliament at the age of 35."
+    ],
+    "collocations": [
+      "team member",
+      "family member",
+      "become a member",
+      "member state"
+    ],
+    "synonyms": [
+      "participant",
+      "associate",
+      "fellow",
+      "colleague"
+    ],
+    "antonyms": [
+      "non-member",
+      "outsider"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "return",
+    "phonetic": "/rɪˈtɜːn/",
+    "definitionEn": "to come or go back to a place or person; to give or send something back",
+    "definitionCn": "返回；归还；回报",
+    "examples": [
+      "She returned home after a long trip abroad.",
+      "He returned the borrowed book to the library.",
+      "The company expects a good return on its investment."
+    ],
+    "collocations": [
+      "return home",
+      "return flight",
+      "in return",
+      "rate of return"
+    ],
+    "synonyms": [
+      "come back",
+      "go back",
+      "restore",
+      "give back"
+    ],
+    "antonyms": [
+      "leave",
+      "go away",
+      "keep"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "ubiquitous",
+    "phonetic": "/juːˈbɪk.wɪ.təs/",
+    "definitionEn": "present, appearing, or found everywhere",
+    "definitionCn": "无处不在的；普遍存在的",
+    "examples": [
+      "Smartphones have become ubiquitous in modern life.",
+      "Fast food chains are ubiquitous in most major cities.",
+      "The ubiquitous logo of that brand is recognized worldwide."
+    ],
+    "collocations": [
+      "ubiquitous technology",
+      "ubiquitous presence",
+      "become ubiquitous"
+    ],
+    "synonyms": [
+      "omnipresent",
+      "universal",
+      "pervasive",
+      "widespread"
+    ],
+    "antonyms": [
+      "rare",
+      "scarce",
+      "uncommon"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "ephemeral",
+    "phonetic": "/ɪˈfem.ər.əl/",
+    "definitionEn": "lasting for a very short time; transitory",
+    "definitionCn": "短暂的；转瞬即逝的",
+    "examples": [
+      "The beauty of cherry blossoms is ephemeral, lasting only a few weeks.",
+      "Fame can be ephemeral in the age of social media.",
+      "She captured ephemeral moments of joy in her photography."
+    ],
+    "collocations": [
+      "ephemeral beauty",
+      "ephemeral trend",
+      "ephemeral nature"
+    ],
+    "synonyms": [
+      "transient",
+      "fleeting",
+      "momentary",
+      "brief",
+      "short-lived"
+    ],
+    "antonyms": [
+      "permanent",
+      "lasting",
+      "enduring",
+      "eternal"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "pragmatic",
+    "phonetic": "/præɡˈmæt.ɪk/",
+    "definitionEn": "dealing with things sensibly and realistically rather than theoretically",
+    "definitionCn": "务实的；实用的；实际的",
+    "examples": [
+      "She took a pragmatic approach to solving the budget crisis.",
+      "His pragmatic mindset helped him succeed in business.",
+      "A pragmatic solution is often better than a perfect but impractical one."
+    ],
+    "collocations": [
+      "pragmatic approach",
+      "pragmatic decision",
+      "be pragmatic about"
+    ],
+    "synonyms": [
+      "practical",
+      "realistic",
+      "sensible",
+      "utilitarian",
+      "down-to-earth"
+    ],
+    "antonyms": [
+      "idealistic",
+      "impractical",
+      "theoretical",
+      "utopian"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "eloquent",
+    "phonetic": "/ˈel.ə.kwənt/",
+    "definitionEn": "fluent or persuasive in speaking or writing",
+    "definitionCn": "雄辩的；口才好的；有说服力的",
+    "examples": [
+      "She gave an eloquent speech that moved the entire audience.",
+      "His eloquent writing style has won many literary awards.",
+      "An eloquent defense of human rights was delivered at the summit."
+    ],
+    "collocations": [
+      "eloquent speech",
+      "eloquent speaker",
+      "eloquent defense"
+    ],
+    "synonyms": [
+      "articulate",
+      "expressive",
+      "persuasive",
+      "fluent",
+      "well-spoken"
+    ],
+    "antonyms": [
+      "inarticulate",
+      "tongue-tied",
+      "inexpressive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "ambiguous",
+    "phonetic": "/æmˈbɪɡ.ju.əs/",
+    "definitionEn": "open to more than one interpretation; not having one obvious meaning",
+    "definitionCn": "模糊的；有歧义的；含混不清的",
+    "examples": [
+      "The contract terms were ambiguous and led to disputes.",
+      "His answer was ambiguous and did not clearly address the question.",
+      "The law is ambiguous on this particular issue."
+    ],
+    "collocations": [
+      "ambiguous statement",
+      "morally ambiguous",
+      "deliberately ambiguous"
+    ],
+    "synonyms": [
+      "unclear",
+      "vague",
+      "equivocal",
+      "obscure",
+      "uncertain"
+    ],
+    "antonyms": [
+      "clear",
+      "unambiguous",
+      "definite",
+      "explicit"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "inevitable",
+    "phonetic": "/ɪnˈev.ɪ.tə.bəl/",
+    "definitionEn": "certain to happen and unable to be avoided or prevented",
+    "definitionCn": "不可避免的；必然的",
+    "examples": [
+      "Change is inevitable — nothing stays the same forever.",
+      "The collapse of the company seemed inevitable given the financial problems.",
+      "It was inevitable that they would eventually disagree."
+    ],
+    "collocations": [
+      "seems inevitable",
+      "inevitable outcome",
+      "inevitable conclusion",
+      "virtually inevitable"
+    ],
+    "synonyms": [
+      "unavoidable",
+      "certain",
+      "inescapable",
+      "inexorable"
+    ],
+    "antonyms": [
+      "avoidable",
+      "preventable",
+      "uncertain"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "profound",
+    "phonetic": "/prəˈfaʊnd/",
+    "definitionEn": "very great or intense; having deep insight or understanding",
+    "definitionCn": "深刻的；深远的；渊博的",
+    "examples": [
+      "The experience had a profound impact on her worldview.",
+      "He spoke with profound wisdom about loss and resilience.",
+      "The discovery had profound implications for modern biology."
+    ],
+    "collocations": [
+      "profound impact",
+      "profound change",
+      "profound effect",
+      "profound understanding"
+    ],
+    "synonyms": [
+      "deep",
+      "intense",
+      "significant",
+      "far-reaching",
+      "thoughtful"
+    ],
+    "antonyms": [
+      "superficial",
+      "shallow",
+      "minor",
+      "trivial"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "paradox",
+    "phonetic": "/ˈpær.ə.dɒks/",
+    "definitionEn": "a situation or statement that seems impossible or contradictory but may be true",
+    "definitionCn": "悖论；矛盾；自相矛盾的人",
+    "examples": [
+      "It's a paradox that more choices can sometimes make people less happy.",
+      "The paradox of tolerance suggests that tolerating intolerance leads to less tolerance.",
+      "She found it a paradox that working less actually made her more productive."
+    ],
+    "collocations": [
+      "central paradox",
+      "seeming paradox",
+      "interesting paradox"
+    ],
+    "synonyms": [
+      "contradiction",
+      "irony",
+      "puzzle",
+      "enigma"
+    ],
+    "antonyms": [
+      "consistency",
+      "logic"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "resilience",
+    "phonetic": "/rɪˈzɪl.i.əns/",
+    "definitionEn": "the capacity to recover quickly from difficulties; toughness",
+    "definitionCn": "韧性；复原力；适应力",
+    "examples": [
+      "Her resilience after the accident inspired everyone around her.",
+      "Building resilience in children helps them cope with life's challenges.",
+      "Economic resilience is crucial during times of global uncertainty."
+    ],
+    "collocations": [
+      "emotional resilience",
+      "build resilience",
+      "mental resilience",
+      "show resilience"
+    ],
+    "synonyms": [
+      "toughness",
+      "elasticity",
+      "strength",
+      "flexibility",
+      "adaptability"
+    ],
+    "antonyms": [
+      "fragility",
+      "weakness",
+      "vulnerability"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "perspective",
+    "phonetic": "/pəˈspek.tɪv/",
+    "definitionEn": "a particular attitude toward or way of regarding something; a point of view",
+    "definitionCn": "观点；视角；透视",
+    "examples": [
+      "Travel gives you a new perspective on life.",
+      "From his perspective, the decision made perfect sense.",
+      "She tried to see the problem from a different perspective."
+    ],
+    "collocations": [
+      "new perspective",
+      "different perspective",
+      "put into perspective",
+      "broader perspective"
+    ],
+    "synonyms": [
+      "viewpoint",
+      "standpoint",
+      "outlook",
+      "angle",
+      "opinion"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "ambition",
+    "phonetic": "/æmˈbɪʃ.ən/",
+    "definitionEn": "a strong desire to do or achieve something",
+    "definitionCn": "雄心；抱负；野心",
+    "examples": [
+      "Her ambition was to become a respected scientist.",
+      "He had the ambition to build a company from scratch.",
+      "Without ambition, it is difficult to achieve great things."
+    ],
+    "collocations": [
+      "burning ambition",
+      "fulfill ambition",
+      "political ambition",
+      "lack ambition"
+    ],
+    "synonyms": [
+      "aspiration",
+      "goal",
+      "drive",
+      "determination",
+      "desire"
+    ],
+    "antonyms": [
+      "complacency",
+      "indifference",
+      "laziness"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "innovation",
+    "phonetic": "/ˌɪn.əˈveɪ.ʃən/",
+    "definitionEn": "the action or process of introducing new ideas, devices, or methods",
+    "definitionCn": "创新；革新；创举",
+    "examples": [
+      "Innovation is the key driver of economic growth.",
+      "She introduced several innovations that transformed the production line.",
+      "The tech company is known for its culture of innovation."
+    ],
+    "collocations": [
+      "drive innovation",
+      "innovation hub",
+      "culture of innovation",
+      "technological innovation"
+    ],
+    "synonyms": [
+      "invention",
+      "novelty",
+      "breakthrough",
+      "advancement",
+      "reform"
+    ],
+    "antonyms": [
+      "stagnation",
+      "tradition",
+      "conservatism"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "collaborate",
+    "phonetic": "/kəˈlæb.ə.reɪt/",
+    "definitionEn": "to work jointly on an activity or project",
+    "definitionCn": "合作；协作",
+    "examples": [
+      "The two teams collaborated on the product launch.",
+      "She loves to collaborate with creative people from diverse backgrounds.",
+      "Universities and businesses need to collaborate more closely."
+    ],
+    "collocations": [
+      "collaborate with",
+      "closely collaborate",
+      "collaborate on a project"
+    ],
+    "synonyms": [
+      "cooperate",
+      "work together",
+      "partner",
+      "join forces",
+      "team up"
+    ],
+    "antonyms": [
+      "compete",
+      "work alone"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "negotiate",
+    "phonetic": "/nɪˈɡəʊ.ʃi.eɪt/",
+    "definitionEn": "to try to reach an agreement or compromise through discussion",
+    "definitionCn": "谈判；协商；议价",
+    "examples": [
+      "She negotiated a higher salary before accepting the job offer.",
+      "The two countries agreed to negotiate a peace treaty.",
+      "He had to negotiate a tricky bend in the road."
+    ],
+    "collocations": [
+      "negotiate a deal",
+      "skillfully negotiate",
+      "negotiate terms",
+      "negotiate with"
+    ],
+    "synonyms": [
+      "bargain",
+      "discuss",
+      "mediate",
+      "arrange",
+      "settle"
+    ],
+    "antonyms": [
+      "demand",
+      "refuse",
+      "insist"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "analyze",
+    "phonetic": "/ˈæn.ə.laɪz/",
+    "definitionEn": "to examine methodically and in detail in order to explain or interpret",
+    "definitionCn": "分析；解析；剖析",
+    "examples": [
+      "She analyzed the data and found a clear trend.",
+      "The doctor analyzed the test results before making a diagnosis.",
+      "We need to analyze the situation before deciding what to do."
+    ],
+    "collocations": [
+      "analyze data",
+      "critically analyze",
+      "analyze results",
+      "analyze behavior"
+    ],
+    "synonyms": [
+      "examine",
+      "study",
+      "evaluate",
+      "assess",
+      "investigate"
+    ],
+    "antonyms": [
+      "overlook",
+      "ignore",
+      "synthesize"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "evaluate",
+    "phonetic": "/ɪˈvæl.ju.eɪt/",
+    "definitionEn": "to form an idea of the amount, number, or value of something; to assess",
+    "definitionCn": "评估；评价；评定",
+    "examples": [
+      "The teacher evaluated each student's progress individually.",
+      "We need to evaluate the risks before proceeding.",
+      "She evaluated the pros and cons of moving abroad."
+    ],
+    "collocations": [
+      "evaluate performance",
+      "evaluate options",
+      "critically evaluate",
+      "evaluate results"
+    ],
+    "synonyms": [
+      "assess",
+      "appraise",
+      "judge",
+      "measure",
+      "rate"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "strategy",
+    "phonetic": "/ˈstræt.ə.dʒi/",
+    "definitionEn": "a plan of action designed to achieve a long-term or overall aim",
+    "definitionCn": "策略；战略；计谋",
+    "examples": [
+      "The company needs a clear strategy to compete globally.",
+      "She developed a strategy for improving her study habits.",
+      "His strategy for the chess game paid off in the final round."
+    ],
+    "collocations": [
+      "business strategy",
+      "marketing strategy",
+      "develop a strategy",
+      "long-term strategy"
+    ],
+    "synonyms": [
+      "plan",
+      "approach",
+      "tactic",
+      "scheme",
+      "policy"
+    ],
+    "antonyms": [
+      "improvisation",
+      "chaos"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "implement",
+    "phonetic": "/ˈɪm.plɪ.ment/",
+    "definitionEn": "to put a plan or decision into effect",
+    "definitionCn": "实施；执行；落实",
+    "examples": [
+      "The new policy will be implemented next month.",
+      "She successfully implemented cost-saving measures in her department.",
+      "It takes time to implement a complex software system."
+    ],
+    "collocations": [
+      "implement a plan",
+      "fully implement",
+      "implement changes",
+      "implement policy"
+    ],
+    "synonyms": [
+      "execute",
+      "carry out",
+      "apply",
+      "enforce",
+      "realize"
+    ],
+    "antonyms": [
+      "ignore",
+      "abandon",
+      "propose"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "perceive",
+    "phonetic": "/pəˈsiːv/",
+    "definitionEn": "to become aware of something through the senses; to interpret or understand",
+    "definitionCn": "感知；察觉；理解",
+    "examples": [
+      "How we perceive the world affects our emotions and behavior.",
+      "She perceived a slight change in his tone of voice.",
+      "He is perceived as a strong leader by his colleagues."
+    ],
+    "collocations": [
+      "perceive as",
+      "widely perceived",
+      "perceive a difference",
+      "perceive risk"
+    ],
+    "synonyms": [
+      "sense",
+      "notice",
+      "observe",
+      "detect",
+      "recognize"
+    ],
+    "antonyms": [
+      "miss",
+      "overlook",
+      "ignore"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "diverse",
+    "phonetic": "/daɪˈvɜːs/",
+    "definitionEn": "showing a great deal of variety; very different from each other",
+    "definitionCn": "多样的；各种各样的",
+    "examples": [
+      "The city has a diverse population from many countries.",
+      "She has diverse interests ranging from art to science.",
+      "A diverse team brings different ideas and approaches."
+    ],
+    "collocations": [
+      "culturally diverse",
+      "diverse background",
+      "diverse range",
+      "diverse opinion"
+    ],
+    "synonyms": [
+      "varied",
+      "assorted",
+      "different",
+      "heterogeneous",
+      "mixed"
+    ],
+    "antonyms": [
+      "uniform",
+      "homogeneous",
+      "similar"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "transparent",
+    "phonetic": "/trænsˈpær.ənt/",
+    "definitionEn": "easy to perceive or detect; allowing light to pass through; open and honest",
+    "definitionCn": "透明的；坦诚的；显而易见的",
+    "examples": [
+      "The company promises to be transparent about its finances.",
+      "The glass wall makes the office feel open and transparent.",
+      "Good governance requires transparent decision-making."
+    ],
+    "collocations": [
+      "fully transparent",
+      "transparent process",
+      "transparent communication",
+      "be transparent about"
+    ],
+    "synonyms": [
+      "clear",
+      "open",
+      "honest",
+      "see-through",
+      "candid"
+    ],
+    "antonyms": [
+      "opaque",
+      "secretive",
+      "hidden",
+      "deceptive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "sustain",
+    "phonetic": "/səˈsteɪn/",
+    "definitionEn": "to strengthen or support physically or mentally; to keep going over time",
+    "definitionCn": "维持；支撑；支持",
+    "examples": [
+      "It is difficult to sustain such a rapid pace of growth.",
+      "She sustained a knee injury during the marathon.",
+      "Regular watering is needed to sustain the garden."
+    ],
+    "collocations": [
+      "sustain growth",
+      "sustain life",
+      "sustainable development",
+      "sustain effort"
+    ],
+    "synonyms": [
+      "maintain",
+      "support",
+      "uphold",
+      "continue",
+      "keep up"
+    ],
+    "antonyms": [
+      "undermine",
+      "abandon",
+      "end"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "consequence",
+    "phonetic": "/ˈkɒn.sɪ.kwəns/",
+    "definitionEn": "a result or effect of an action or condition",
+    "definitionCn": "后果；结果；影响",
+    "examples": [
+      "The consequences of climate change are already being felt.",
+      "She faced serious consequences for breaking the company rules.",
+      "Every decision has consequences that you must be prepared to accept."
+    ],
+    "collocations": [
+      "face consequences",
+      "serious consequence",
+      "unintended consequence",
+      "as a consequence"
+    ],
+    "synonyms": [
+      "result",
+      "outcome",
+      "effect",
+      "repercussion",
+      "implication"
+    ],
+    "antonyms": [
+      "cause",
+      "reason"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "phenomenon",
+    "phonetic": "/fɪˈnɒm.ɪ.nən/",
+    "definitionEn": "a fact or situation that is observed to exist or happen, especially one whose cause is in question",
+    "definitionCn": "现象；奇才；非凡的人",
+    "examples": [
+      "Global warming is a complex natural and human phenomenon.",
+      "The Northern Lights are a spectacular natural phenomenon.",
+      "Social media is a modern phenomenon that has changed communication."
+    ],
+    "collocations": [
+      "natural phenomenon",
+      "rare phenomenon",
+      "global phenomenon",
+      "explain a phenomenon"
+    ],
+    "synonyms": [
+      "occurrence",
+      "event",
+      "situation",
+      "development"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "capacity",
+    "phonetic": "/kəˈpæs.ɪ.ti/",
+    "definitionEn": "the maximum amount that something can contain or produce; the ability to do something",
+    "definitionCn": "能力；容量；容积",
+    "examples": [
+      "The stadium has a capacity of 80,000 spectators.",
+      "She has the capacity to handle pressure extremely well.",
+      "We need to build our capacity to respond to crises quickly."
+    ],
+    "collocations": [
+      "full capacity",
+      "increase capacity",
+      "mental capacity",
+      "capacity building"
+    ],
+    "synonyms": [
+      "ability",
+      "capability",
+      "volume",
+      "potential",
+      "power"
+    ],
+    "antonyms": [
+      "inability",
+      "incapacity"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "principle",
+    "phonetic": "/ˈprɪn.sɪ.pəl/",
+    "definitionEn": "a fundamental truth or proposition that serves as the foundation for a system of belief or behavior",
+    "definitionCn": "原则；原理；道义",
+    "examples": [
+      "She lives by the principle of treating others with respect.",
+      "The company operates on the principle of fair trade.",
+      "He refused to compromise his principles for financial gain."
+    ],
+    "collocations": [
+      "moral principle",
+      "guiding principle",
+      "in principle",
+      "stand on principle"
+    ],
+    "synonyms": [
+      "rule",
+      "standard",
+      "belief",
+      "value",
+      "tenet"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "acknowledge",
+    "phonetic": "/əkˈnɒl.ɪdʒ/",
+    "definitionEn": "to accept or admit the existence or truth of something",
+    "definitionCn": "承认；致谢；确认收到",
+    "examples": [
+      "She acknowledged that the project had not gone as planned.",
+      "He acknowledged the support of his family in his acceptance speech.",
+      "It is important to acknowledge mistakes and learn from them."
+    ],
+    "collocations": [
+      "acknowledge a mistake",
+      "widely acknowledged",
+      "acknowledge receipt",
+      "publicly acknowledge"
+    ],
+    "synonyms": [
+      "admit",
+      "accept",
+      "recognize",
+      "confirm",
+      "concede"
+    ],
+    "antonyms": [
+      "deny",
+      "ignore",
+      "dispute"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "emphasize",
+    "phonetic": "/ˈem.fə.saɪz/",
+    "definitionEn": "to give special importance or prominence to something",
+    "definitionCn": "强调；着重说明",
+    "examples": [
+      "She emphasized the importance of teamwork in her speech.",
+      "The report emphasizes the need for immediate action.",
+      "He emphasized that all employees must follow safety procedures."
+    ],
+    "collocations": [
+      "strongly emphasize",
+      "emphasize the importance",
+      "emphasize the need"
+    ],
+    "synonyms": [
+      "stress",
+      "highlight",
+      "underline",
+      "accentuate",
+      "focus on"
+    ],
+    "antonyms": [
+      "minimize",
+      "downplay",
+      "understate"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "maintain",
+    "phonetic": "/meɪnˈteɪn/",
+    "definitionEn": "to cause or enable a condition or state to continue",
+    "definitionCn": "维护；保持；坚持",
+    "examples": [
+      "It is important to maintain a healthy lifestyle.",
+      "She maintains close contact with her family abroad.",
+      "Regular servicing is required to maintain the car properly."
+    ],
+    "collocations": [
+      "maintain balance",
+      "maintain standards",
+      "maintain contact",
+      "maintain order"
+    ],
+    "synonyms": [
+      "keep",
+      "preserve",
+      "sustain",
+      "uphold",
+      "continue"
+    ],
+    "antonyms": [
+      "abandon",
+      "neglect",
+      "discontinue"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "establish",
+    "phonetic": "/ɪˈstæb.lɪʃ/",
+    "definitionEn": "to set up something on a firm or permanent basis",
+    "definitionCn": "建立；确立；查明",
+    "examples": [
+      "The company was established in 1995 by two engineers.",
+      "She established herself as a leading expert in her field.",
+      "The research established a clear link between sleep and memory."
+    ],
+    "collocations": [
+      "establish a company",
+      "establish contact",
+      "well established",
+      "establish trust"
+    ],
+    "synonyms": [
+      "found",
+      "create",
+      "set up",
+      "institute",
+      "determine"
+    ],
+    "antonyms": [
+      "abolish",
+      "dismantle",
+      "dissolve"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "demonstrate",
+    "phonetic": "/ˈdem.ən.streɪt/",
+    "definitionEn": "to clearly show the existence or truth of something by giving evidence",
+    "definitionCn": "证明；展示；演示",
+    "examples": [
+      "She demonstrated the new software features in the meeting.",
+      "His research demonstrates a correlation between diet and longevity.",
+      "The protest was meant to demonstrate public opposition to the policy."
+    ],
+    "collocations": [
+      "demonstrate ability",
+      "clearly demonstrate",
+      "demonstrate how",
+      "demonstrate support"
+    ],
+    "synonyms": [
+      "show",
+      "prove",
+      "illustrate",
+      "exhibit",
+      "display"
+    ],
+    "antonyms": [
+      "conceal",
+      "hide",
+      "disprove"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "fundamental",
+    "phonetic": "/ˌfʌn.dəˈmen.təl/",
+    "definitionEn": "forming a necessary base or core; of central importance",
+    "definitionCn": "基本的；根本的；基础的",
+    "examples": [
+      "Freedom of speech is a fundamental right in a democracy.",
+      "Understanding grammar is fundamental to learning a language.",
+      "The discovery was fundamental to our current understanding of physics."
+    ],
+    "collocations": [
+      "fundamental right",
+      "fundamental change",
+      "fundamental principle",
+      "absolutely fundamental"
+    ],
+    "synonyms": [
+      "basic",
+      "essential",
+      "core",
+      "primary",
+      "underlying"
+    ],
+    "antonyms": [
+      "secondary",
+      "peripheral",
+      "minor",
+      "trivial"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "complex",
+    "phonetic": "/ˈkɒm.pleks/",
+    "definitionEn": "consisting of many different and connected parts; not simple",
+    "definitionCn": "复杂的；复合的；综合体",
+    "examples": [
+      "Climate change is a complex issue with no simple solutions.",
+      "She enjoys solving complex mathematical problems.",
+      "The new building is part of a large office complex."
+    ],
+    "collocations": [
+      "complex situation",
+      "complex system",
+      "highly complex",
+      "apartment complex"
+    ],
+    "synonyms": [
+      "complicated",
+      "intricate",
+      "involved",
+      "elaborate",
+      "multifaceted"
+    ],
+    "antonyms": [
+      "simple",
+      "straightforward",
+      "easy"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "impact",
+    "phonetic": "/ˈɪm.pækt/",
+    "definitionEn": "the strong effect or influence that something has on a situation or person",
+    "definitionCn": "影响；冲击；作用",
+    "examples": [
+      "The new policy had a significant impact on the local economy.",
+      "She wants to make a positive impact in her community.",
+      "The impact of social media on young people's mental health is concerning."
+    ],
+    "collocations": [
+      "positive impact",
+      "negative impact",
+      "high impact",
+      "environmental impact"
+    ],
+    "synonyms": [
+      "effect",
+      "influence",
+      "consequence",
+      "impression"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "crucial",
+    "phonetic": "/ˈkruː.ʃəl/",
+    "definitionEn": "decisive and of the greatest importance",
+    "definitionCn": "至关重要的；关键的",
+    "examples": [
+      "It is crucial to act now to address climate change.",
+      "She played a crucial role in the success of the project.",
+      "The first five years of life are crucial for brain development."
+    ],
+    "collocations": [
+      "crucial role",
+      "absolutely crucial",
+      "crucial decision",
+      "crucial moment"
+    ],
+    "synonyms": [
+      "critical",
+      "vital",
+      "essential",
+      "pivotal",
+      "key"
+    ],
+    "antonyms": [
+      "unimportant",
+      "trivial",
+      "minor",
+      "insignificant"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "overcome",
+    "phonetic": "/ˌəʊ.vəˈkʌm/",
+    "definitionEn": "to succeed in dealing with or controlling a problem or difficulty",
+    "definitionCn": "克服；战胜；压倒",
+    "examples": [
+      "She overcame many obstacles on her path to success.",
+      "He was overcome with emotion when he saw his daughter graduate.",
+      "You can overcome fear through practice and perseverance."
+    ],
+    "collocations": [
+      "overcome fear",
+      "overcome challenges",
+      "overcome obstacles",
+      "hard to overcome"
+    ],
+    "synonyms": [
+      "conquer",
+      "defeat",
+      "master",
+      "surmount",
+      "prevail over"
+    ],
+    "antonyms": [
+      "succumb",
+      "surrender",
+      "yield"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "identify",
+    "phonetic": "/aɪˈden.tɪ.faɪ/",
+    "definitionEn": "to recognize or be able to name someone or something",
+    "definitionCn": "识别；确认；认同",
+    "examples": [
+      "The police identified the suspect through security footage.",
+      "She was able to identify the problem quickly.",
+      "Scientists identified a new species of bird in the rainforest."
+    ],
+    "collocations": [
+      "identify a problem",
+      "clearly identify",
+      "identify with",
+      "identify opportunities"
+    ],
+    "synonyms": [
+      "recognize",
+      "distinguish",
+      "pinpoint",
+      "determine",
+      "spot"
+    ],
+    "antonyms": [
+      "misidentify",
+      "confuse",
+      "overlook"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "debate",
+    "phonetic": "/dɪˈbeɪt/",
+    "definitionEn": "a formal discussion on a topic in a public meeting or legislative assembly",
+    "definitionCn": "辩论；讨论；争论",
+    "examples": [
+      "There was a lively debate about the new tax proposal.",
+      "She participated in a national debate competition.",
+      "Scientists continue to debate the causes of the disease."
+    ],
+    "collocations": [
+      "heated debate",
+      "public debate",
+      "open for debate",
+      "debate competition"
+    ],
+    "synonyms": [
+      "discussion",
+      "argument",
+      "dispute",
+      "deliberation"
+    ],
+    "antonyms": [
+      "agreement",
+      "consensus"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "reveal",
+    "phonetic": "/rɪˈviːl/",
+    "definitionEn": "to make previously unknown information known to others",
+    "definitionCn": "揭示；透露；显示",
+    "examples": [
+      "The investigation revealed a pattern of corruption.",
+      "She revealed the secret location of the treasure.",
+      "His expression revealed his true feelings about the situation."
+    ],
+    "collocations": [
+      "reveal the truth",
+      "newly revealed",
+      "reveal details",
+      "reveal a secret"
+    ],
+    "synonyms": [
+      "disclose",
+      "expose",
+      "uncover",
+      "show",
+      "divulge"
+    ],
+    "antonyms": [
+      "hide",
+      "conceal",
+      "cover up",
+      "withhold"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "inspire",
+    "phonetic": "/ɪnˈspaɪər/",
+    "definitionEn": "to fill someone with the urge or ability to do or feel something",
+    "definitionCn": "激励；鼓舞；启发",
+    "examples": [
+      "Her story inspired thousands of young people to pursue their dreams.",
+      "The teacher inspired his students to think critically.",
+      "Great leaders inspire others through their words and actions."
+    ],
+    "collocations": [
+      "inspire others",
+      "inspire confidence",
+      "truly inspiring",
+      "inspire a generation"
+    ],
+    "synonyms": [
+      "motivate",
+      "encourage",
+      "stimulate",
+      "uplift",
+      "energize"
+    ],
+    "antonyms": [
+      "discourage",
+      "demotivate",
+      "demoralize"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "obvious",
+    "phonetic": "/ˈɒb.vi.əs/",
+    "definitionEn": "easily perceived or understood; clear; self-evident",
+    "definitionCn": "明显的；显而易见的",
+    "examples": [
+      "It was obvious that she was tired after the long journey.",
+      "The obvious solution to the problem was overlooked by everyone.",
+      "He made his displeasure obvious by leaving the meeting early."
+    ],
+    "collocations": [
+      "quite obvious",
+      "painfully obvious",
+      "state the obvious",
+      "obvious reason"
+    ],
+    "synonyms": [
+      "clear",
+      "evident",
+      "apparent",
+      "plain",
+      "noticeable"
+    ],
+    "antonyms": [
+      "unclear",
+      "hidden",
+      "obscure",
+      "subtle"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "primary",
+    "phonetic": "/ˈpraɪ.mə.ri/",
+    "definitionEn": "of chief importance; principal",
+    "definitionCn": "主要的；首要的；初级的",
+    "examples": [
+      "Her primary concern was the safety of her children.",
+      "The primary goal of the project is to reduce carbon emissions.",
+      "He attended primary school in the village where he grew up."
+    ],
+    "collocations": [
+      "primary school",
+      "primary focus",
+      "primary goal",
+      "primary source"
+    ],
+    "synonyms": [
+      "main",
+      "chief",
+      "principal",
+      "first",
+      "key"
+    ],
+    "antonyms": [
+      "secondary",
+      "minor",
+      "subordinate"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "benefit",
+    "phonetic": "/ˈben.ɪ.fɪt/",
+    "definitionEn": "an advantage or profit gained from something",
+    "definitionCn": "好处；利益；福利",
+    "examples": [
+      "Regular exercise has many benefits for both body and mind.",
+      "She received unemployment benefits while looking for work.",
+      "The new bridge will benefit the entire community."
+    ],
+    "collocations": [
+      "health benefit",
+      "mutual benefit",
+      "social benefit",
+      "for the benefit of"
+    ],
+    "synonyms": [
+      "advantage",
+      "gain",
+      "profit",
+      "asset",
+      "reward"
+    ],
+    "antonyms": [
+      "disadvantage",
+      "harm",
+      "loss",
+      "detriment"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "conscious",
+    "phonetic": "/ˈkɒn.ʃəs/",
+    "definitionEn": "aware of and responding to one's surroundings; having knowledge of something",
+    "definitionCn": "有意识的；察觉到的；自觉的",
+    "examples": [
+      "She made a conscious effort to be more patient.",
+      "He was barely conscious when the paramedics arrived.",
+      "Being conscious of your impact on the environment is important."
+    ],
+    "collocations": [
+      "become conscious",
+      "fully conscious",
+      "self-conscious",
+      "environmentally conscious"
+    ],
+    "synonyms": [
+      "aware",
+      "awake",
+      "alert",
+      "deliberate",
+      "intentional"
+    ],
+    "antonyms": [
+      "unconscious",
+      "unaware",
+      "oblivious",
+      "asleep"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "tradition",
+    "phonetic": "/trəˈdɪʃ.ən/",
+    "definitionEn": "the transmission of customs or beliefs from generation to generation",
+    "definitionCn": "传统；惯例；风俗",
+    "examples": [
+      "Celebrating the New Year is an important tradition in many cultures.",
+      "The tradition of giving gifts dates back centuries.",
+      "She carried on the family tradition of making homemade jam."
+    ],
+    "collocations": [
+      "keep a tradition",
+      "family tradition",
+      "cultural tradition",
+      "break with tradition"
+    ],
+    "synonyms": [
+      "custom",
+      "practice",
+      "convention",
+      "heritage"
+    ],
+    "antonyms": [
+      "innovation",
+      "modernity"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "pattern",
+    "phonetic": "/ˈpæt.ən/",
+    "definitionEn": "a repeated form, design, or sequence; an example or model used as a guide",
+    "definitionCn": "模式；规律；图案",
+    "examples": [
+      "She noticed a pattern in the way the data was changing.",
+      "The fabric has a beautiful floral pattern.",
+      "He has a pattern of arriving late to meetings."
+    ],
+    "collocations": [
+      "behavior pattern",
+      "sleep pattern",
+      "design pattern",
+      "see a pattern"
+    ],
+    "synonyms": [
+      "design",
+      "model",
+      "arrangement",
+      "system",
+      "sequence"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "represent",
+    "phonetic": "/ˌrep.rɪˈzent/",
+    "definitionEn": "to be a symbol or expression of something; to act or speak on behalf of someone",
+    "definitionCn": "代表；表示；呈现",
+    "examples": [
+      "She was chosen to represent her country at the Olympics.",
+      "The lawyer was hired to represent the defendant in court.",
+      "The blue color represents trust and loyalty."
+    ],
+    "collocations": [
+      "represent a company",
+      "represent interests",
+      "widely represented",
+      "represent yourself"
+    ],
+    "synonyms": [
+      "symbolize",
+      "stand for",
+      "denote",
+      "speak for",
+      "portray"
+    ],
+    "antonyms": [
+      "misrepresent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "influence",
+    "phonetic": "/ˈɪn.flu.əns/",
+    "definitionEn": "the capacity to have an effect on the character or behavior of someone or something",
+    "definitionCn": "影响；影响力；感染力",
+    "examples": [
+      "Music has a strong influence on people's emotions.",
+      "She had a great influence on the students she taught.",
+      "He was influenced by his mentor to pursue a career in medicine."
+    ],
+    "collocations": [
+      "positive influence",
+      "be under the influence",
+      "influence others",
+      "major influence"
+    ],
+    "synonyms": [
+      "impact",
+      "effect",
+      "power",
+      "sway",
+      "control"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "attitude",
+    "phonetic": "/ˈæt.ɪ.tjuːd/",
+    "definitionEn": "a settled way of thinking or feeling about someone or something",
+    "definitionCn": "态度；姿态；看法",
+    "examples": [
+      "She has a positive attitude toward learning.",
+      "Your attitude toward work determines how far you go.",
+      "He changed his attitude after the difficult experience."
+    ],
+    "collocations": [
+      "positive attitude",
+      "negative attitude",
+      "attitude change",
+      "attitude toward"
+    ],
+    "synonyms": [
+      "outlook",
+      "stance",
+      "opinion",
+      "view",
+      "disposition"
+    ],
+    "antonyms": [],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "curious",
+    "phonetic": "/ˈkjʊər.i.əs/",
+    "definitionEn": "eager to know or learn something; strange and unusual",
+    "definitionCn": "好奇的；奇怪的",
+    "examples": [
+      "She is naturally curious and always asks many questions.",
+      "The child was curious about where rain comes from.",
+      "It's a curious situation — nobody seems to know the answer."
+    ],
+    "collocations": [
+      "naturally curious",
+      "curious about",
+      "curious fact",
+      "intellectually curious"
+    ],
+    "synonyms": [
+      "inquisitive",
+      "interested",
+      "questioning",
+      "nosy",
+      "strange"
+    ],
+    "antonyms": [
+      "indifferent",
+      "uninterested",
+      "incurious"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "confident",
+    "phonetic": "/ˈkɒn.fɪ.dənt/",
+    "definitionEn": "feeling or showing certainty about something; self-assured",
+    "definitionCn": "自信的；有把握的",
+    "examples": [
+      "She walked into the interview feeling confident and prepared.",
+      "He gave a confident presentation to the board of directors.",
+      "Being confident in your abilities helps you perform better."
+    ],
+    "collocations": [
+      "feel confident",
+      "quietly confident",
+      "confident smile",
+      "confident approach"
+    ],
+    "synonyms": [
+      "self-assured",
+      "positive",
+      "certain",
+      "bold",
+      "assertive"
+    ],
+    "antonyms": [
+      "insecure",
+      "unsure",
+      "timid",
+      "nervous"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "patient",
+    "phonetic": "/ˈpeɪ.ʃənt/",
+    "definitionEn": "able to accept or tolerate delays without becoming annoyed; a person receiving medical care",
+    "definitionCn": "耐心的；病人",
+    "examples": [
+      "Learning a new language requires you to be patient with yourself.",
+      "The doctor spoke calmly to the patient about the treatment.",
+      "She was patient with the slow learners in her class."
+    ],
+    "collocations": [
+      "be patient",
+      "patient care",
+      "patient person",
+      "terminally ill patient"
+    ],
+    "synonyms": [
+      "tolerant",
+      "calm",
+      "forbearing",
+      "persevering"
+    ],
+    "antonyms": [
+      "impatient",
+      "irritable",
+      "restless"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "grateful",
+    "phonetic": "/ˈɡreɪt.fəl/",
+    "definitionEn": "feeling or showing thanks for something someone has done for you",
+    "definitionCn": "感激的；感谢的",
+    "examples": [
+      "She was deeply grateful for the support she received.",
+      "He felt grateful to have such dedicated colleagues.",
+      "I am grateful for every opportunity I have been given."
+    ],
+    "collocations": [
+      "feel grateful",
+      "be grateful for",
+      "eternally grateful",
+      "deeply grateful"
+    ],
+    "synonyms": [
+      "thankful",
+      "appreciative",
+      "obliged",
+      "indebted"
+    ],
+    "antonyms": [
+      "ungrateful",
+      "unthankful",
+      "indifferent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "brilliant",
+    "phonetic": "/ˈbrɪl.i.ənt/",
+    "definitionEn": "exceptionally clever or talented; bright and vivid",
+    "definitionCn": "出色的；杰出的；明亮的",
+    "examples": [
+      "She gave a brilliant performance in the final concert.",
+      "He had a brilliant mind that could solve any problem.",
+      "The fireworks lit up the sky with brilliant colors."
+    ],
+    "collocations": [
+      "brilliant idea",
+      "brilliant mind",
+      "absolutely brilliant",
+      "brilliant career"
+    ],
+    "synonyms": [
+      "outstanding",
+      "excellent",
+      "exceptional",
+      "gifted",
+      "luminous"
+    ],
+    "antonyms": [
+      "dull",
+      "mediocre",
+      "dim",
+      "ordinary"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "gentle",
+    "phonetic": "/ˈdʒen.təl/",
+    "definitionEn": "mild in temperament or behavior; kind or tender",
+    "definitionCn": "温柔的；温和的；轻柔的",
+    "examples": [
+      "She has a gentle manner that puts people at ease.",
+      "He spoke in a gentle voice to calm the frightened child.",
+      "A gentle breeze was blowing through the trees."
+    ],
+    "collocations": [
+      "gentle touch",
+      "gentle reminder",
+      "gentle giant",
+      "gentle slope"
+    ],
+    "synonyms": [
+      "soft",
+      "mild",
+      "tender",
+      "kind",
+      "calm"
+    ],
+    "antonyms": [
+      "rough",
+      "harsh",
+      "aggressive",
+      "violent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "brave",
+    "phonetic": "/breɪv/",
+    "definitionEn": "ready to face and endure danger or pain without showing fear",
+    "definitionCn": "勇敢的；无畏的",
+    "examples": [
+      "She was brave enough to speak up about the injustice.",
+      "The firefighters were brave in rescuing people from the burning building.",
+      "It takes a brave person to admit when they are wrong."
+    ],
+    "collocations": [
+      "brave heart",
+      "be brave",
+      "brave decision",
+      "brave face"
+    ],
+    "synonyms": [
+      "courageous",
+      "fearless",
+      "bold",
+      "daring",
+      "heroic"
+    ],
+    "antonyms": [
+      "cowardly",
+      "timid",
+      "fearful",
+      "cowardly"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "creative",
+    "phonetic": "/kriˈeɪ.tɪv/",
+    "definitionEn": "relating to or involving the use of imagination or original ideas",
+    "definitionCn": "创造性的；有创意的",
+    "examples": [
+      "She is a creative designer with a distinctive style.",
+      "Creative thinking helps solve problems in new ways.",
+      "He found a creative solution to the budget challenge."
+    ],
+    "collocations": [
+      "creative thinking",
+      "creative process",
+      "creative writing",
+      "highly creative"
+    ],
+    "synonyms": [
+      "inventive",
+      "imaginative",
+      "innovative",
+      "original",
+      "inspired"
+    ],
+    "antonyms": [
+      "unimaginative",
+      "conventional",
+      "rigid"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "honest",
+    "phonetic": "/ˈɒn.ɪst/",
+    "definitionEn": "free of deceit and untruthfulness; sincere",
+    "definitionCn": "诚实的；坦诚的",
+    "examples": [
+      "She is known for being honest and direct in her feedback.",
+      "Honest communication is the basis of any strong relationship.",
+      "He was honest about his limitations and asked for help."
+    ],
+    "collocations": [
+      "be honest with",
+      "brutally honest",
+      "honest opinion",
+      "honest mistake"
+    ],
+    "synonyms": [
+      "truthful",
+      "sincere",
+      "candid",
+      "frank",
+      "straightforward"
+    ],
+    "antonyms": [
+      "dishonest",
+      "deceitful",
+      "lying",
+      "hypocritical"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "logical",
+    "phonetic": "/ˈlɒdʒ.ɪ.kəl/",
+    "definitionEn": "of or according to the rules of logic; reasonable and rational",
+    "definitionCn": "逻辑的；合理的；理性的",
+    "examples": [
+      "Her argument was clear and logical.",
+      "He approached the problem in a calm, logical way.",
+      "It seems logical to consult an expert before making such a big decision."
+    ],
+    "collocations": [
+      "logical conclusion",
+      "logical approach",
+      "logical thinking",
+      "perfectly logical"
+    ],
+    "synonyms": [
+      "rational",
+      "reasonable",
+      "sound",
+      "sensible",
+      "coherent"
+    ],
+    "antonyms": [
+      "illogical",
+      "irrational",
+      "unreasonable",
+      "absurd"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "flexible",
+    "phonetic": "/ˈflek.sɪ.bəl/",
+    "definitionEn": "willing to change or compromise; able to be bent without breaking",
+    "definitionCn": "灵活的；有弹性的；柔韧的",
+    "examples": [
+      "She is very flexible about working hours.",
+      "A flexible approach is needed to deal with changing circumstances.",
+      "The material is strong yet flexible enough to bend."
+    ],
+    "collocations": [
+      "flexible working",
+      "flexible schedule",
+      "flexible approach",
+      "remain flexible"
+    ],
+    "synonyms": [
+      "adaptable",
+      "versatile",
+      "adjustable",
+      "open",
+      "pliable"
+    ],
+    "antonyms": [
+      "rigid",
+      "inflexible",
+      "stubborn",
+      "fixed"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "reliable",
+    "phonetic": "/rɪˈlaɪ.ə.bəl/",
+    "definitionEn": "consistently good in quality or performance; able to be trusted",
+    "definitionCn": "可靠的；值得信赖的",
+    "examples": [
+      "She is one of the most reliable employees in the company.",
+      "He needs a reliable car for his daily commute.",
+      "Make sure you use a reliable source when doing research."
+    ],
+    "collocations": [
+      "reliable source",
+      "highly reliable",
+      "reliable partner",
+      "depend on reliable"
+    ],
+    "synonyms": [
+      "dependable",
+      "trustworthy",
+      "consistent",
+      "steadfast",
+      "stable"
+    ],
+    "antonyms": [
+      "unreliable",
+      "undependable",
+      "inconsistent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "efficient",
+    "phonetic": "/ɪˈfɪʃ.ənt/",
+    "definitionEn": "achieving maximum productivity with minimum wasted effort or expense",
+    "definitionCn": "有效率的；高效的",
+    "examples": [
+      "She found a more efficient way to organize her daily tasks.",
+      "An efficient engine uses less fuel.",
+      "The new system is much more efficient than the old one."
+    ],
+    "collocations": [
+      "highly efficient",
+      "energy efficient",
+      "efficient use",
+      "efficient system"
+    ],
+    "synonyms": [
+      "productive",
+      "effective",
+      "competent",
+      "streamlined"
+    ],
+    "antonyms": [
+      "inefficient",
+      "wasteful",
+      "unproductive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "responsible",
+    "phonetic": "/rɪˈspɒn.sɪ.bəl/",
+    "definitionEn": "having an obligation to do something; being the cause of something",
+    "definitionCn": "负责任的；有责任心的",
+    "examples": [
+      "She is responsible for managing the entire marketing budget.",
+      "Being responsible means owning your mistakes.",
+      "Parents are responsible for their children's safety."
+    ],
+    "collocations": [
+      "be responsible for",
+      "responsible adult",
+      "feel responsible",
+      "responsible decision"
+    ],
+    "synonyms": [
+      "accountable",
+      "answerable",
+      "reliable",
+      "dependable",
+      "trustworthy"
+    ],
+    "antonyms": [
+      "irresponsible",
+      "careless",
+      "reckless"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "independent",
+    "phonetic": "/ˌɪn.dɪˈpen.dənt/",
+    "definitionEn": "free from outside control; not depending on another's authority",
+    "definitionCn": "独立的；自主的",
+    "examples": [
+      "She is very independent and prefers to solve problems on her own.",
+      "He moved out to become more independent.",
+      "An independent audit confirmed the company's financial health."
+    ],
+    "collocations": [
+      "independent thinking",
+      "financial independent",
+      "independent review",
+      "become independent"
+    ],
+    "synonyms": [
+      "self-reliant",
+      "autonomous",
+      "free",
+      "self-sufficient"
+    ],
+    "antonyms": [
+      "dependent",
+      "reliant",
+      "controlled"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "ancient",
+    "phonetic": "/ˈeɪn.ʃənt/",
+    "definitionEn": "belonging to the very distant past; very old",
+    "definitionCn": "古老的；古代的；远古的",
+    "examples": [
+      "They visited the ancient ruins of Rome on their holiday.",
+      "Ancient civilizations developed many innovations still in use today.",
+      "She has an ancient copy of a rare book in her collection."
+    ],
+    "collocations": [
+      "ancient history",
+      "ancient times",
+      "ancient civilization",
+      "ancient Rome"
+    ],
+    "synonyms": [
+      "old",
+      "historic",
+      "antique",
+      "archaic",
+      "primeval"
+    ],
+    "antonyms": [
+      "modern",
+      "new",
+      "contemporary",
+      "recent"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "rapid",
+    "phonetic": "/ˈræp.ɪd/",
+    "definitionEn": "happening in a short time or at a great rate",
+    "definitionCn": "快速的；迅速的",
+    "examples": [
+      "The rapid growth of technology has transformed industries.",
+      "She made rapid progress after joining the training program.",
+      "The patient made a rapid recovery after the surgery."
+    ],
+    "collocations": [
+      "rapid growth",
+      "rapid change",
+      "rapid development",
+      "at a rapid pace"
+    ],
+    "synonyms": [
+      "fast",
+      "swift",
+      "speedy",
+      "quick",
+      "prompt"
+    ],
+    "antonyms": [
+      "slow",
+      "gradual",
+      "sluggish"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "potential",
+    "phonetic": "/pəˈten.ʃəl/",
+    "definitionEn": "having or showing the capacity to develop into something in the future",
+    "definitionCn": "潜力；潜在的；可能的",
+    "examples": [
+      "She has a lot of potential as an engineer.",
+      "The new drug shows potential as a treatment for the disease.",
+      "Every child has the potential to excel with the right support."
+    ],
+    "collocations": [
+      "full potential",
+      "growth potential",
+      "potential impact",
+      "unlock potential"
+    ],
+    "synonyms": [
+      "possibility",
+      "capability",
+      "promise",
+      "capacity",
+      "likelihood"
+    ],
+    "antonyms": [
+      "impossibility",
+      "limitation"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "precise",
+    "phonetic": "/prɪˈsaɪs/",
+    "definitionEn": "marked by exactness and accuracy of expression or detail",
+    "definitionCn": "精确的；准确的；一丝不苟的",
+    "examples": [
+      "The measurements need to be precise for the experiment to work.",
+      "She gave a precise and detailed account of the incident.",
+      "He is known for his precise use of language."
+    ],
+    "collocations": [
+      "precise measurement",
+      "be precise",
+      "precise detail",
+      "precise answer"
+    ],
+    "synonyms": [
+      "exact",
+      "accurate",
+      "specific",
+      "strict",
+      "correct"
+    ],
+    "antonyms": [
+      "imprecise",
+      "vague",
+      "approximate",
+      "inexact"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "contribute",
+    "phonetic": "/kənˈtrɪb.juːt/",
+    "definitionEn": "to give something, especially money or time, to help achieve or provide something",
+    "definitionCn": "贡献；捐献；促成",
+    "examples": [
+      "She contributes a portion of her salary to charity each month.",
+      "Everyone is expected to contribute to the team effort.",
+      "Stress can contribute to health problems such as high blood pressure."
+    ],
+    "collocations": [
+      "contribute to",
+      "make a contribution",
+      "contribute funds",
+      "significantly contribute"
+    ],
+    "synonyms": [
+      "donate",
+      "give",
+      "provide",
+      "add",
+      "lend"
+    ],
+    "antonyms": [
+      "withhold",
+      "take",
+      "subtract"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "predict",
+    "phonetic": "/prɪˈdɪkt/",
+    "definitionEn": "to say or estimate that a specified thing will happen in the future",
+    "definitionCn": "预测；预报；预言",
+    "examples": [
+      "Scientists predict that temperatures will rise by 2°C by 2100.",
+      "Nobody could predict the outcome of the election.",
+      "She predicted that the project would take longer than expected."
+    ],
+    "collocations": [
+      "predict the future",
+      "accurately predict",
+      "hard to predict",
+      "predict weather"
+    ],
+    "synonyms": [
+      "forecast",
+      "foresee",
+      "anticipate",
+      "project",
+      "estimate"
+    ],
+    "antonyms": [
+      "look back",
+      "recall"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "generate",
+    "phonetic": "/ˈdʒen.ər.eɪt/",
+    "definitionEn": "to produce or create something",
+    "definitionCn": "产生；创造；引发",
+    "examples": [
+      "Solar panels generate electricity from sunlight.",
+      "The event generated a lot of interest and media coverage.",
+      "She generated a list of ideas for the new marketing campaign."
+    ],
+    "collocations": [
+      "generate income",
+      "generate electricity",
+      "generate interest",
+      "generate revenue"
+    ],
+    "synonyms": [
+      "produce",
+      "create",
+      "cause",
+      "bring about",
+      "yield"
+    ],
+    "antonyms": [
+      "consume",
+      "destroy",
+      "eliminate"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "propose",
+    "phonetic": "/prəˈpəʊz/",
+    "definitionEn": "to put forward a plan or suggestion for others to consider",
+    "definitionCn": "提议；建议；求婚",
+    "examples": [
+      "She proposed a new approach to solving the water shortage.",
+      "The government proposed a new law to reduce pollution.",
+      "He got down on one knee and proposed to her in the restaurant."
+    ],
+    "collocations": [
+      "propose a solution",
+      "formally propose",
+      "propose changes",
+      "propose a toast"
+    ],
+    "synonyms": [
+      "suggest",
+      "recommend",
+      "put forward",
+      "offer",
+      "submit"
+    ],
+    "antonyms": [
+      "reject",
+      "oppose",
+      "withdraw"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "intriguing",
+    "phonetic": "/ɪnˈtriː.ɡɪŋ/",
+    "definitionEn": "arousing curiosity or interest; fascinating",
+    "definitionCn": "有趣的；迷人的；引人入胜的",
+    "examples": [
+      "The detective found an intriguing clue at the crime scene.",
+      "She finds the history of ancient civilizations intriguing.",
+      "His intriguing personality makes him popular at parties."
+    ],
+    "collocations": [
+      "intriguing idea",
+      "intriguing mystery",
+      "find intriguing",
+      "intriguing question"
+    ],
+    "synonyms": [
+      "fascinating",
+      "interesting",
+      "captivating",
+      "curious",
+      "compelling"
+    ],
+    "antonyms": [
+      "boring",
+      "dull",
+      "uninteresting"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "exhausted",
+    "phonetic": "/ɪɡˈzɔːs.tɪd/",
+    "definitionEn": "very tired, drained of energy, or completely used up",
+    "definitionCn": "精疲力竭的；耗尽的",
+    "examples": [
+      "She felt completely exhausted after the marathon.",
+      "The rescue team was exhausted after working through the night.",
+      "All available resources were exhausted before they found a solution."
+    ],
+    "collocations": [
+      "completely exhausted",
+      "physically exhausted",
+      "feel exhausted",
+      "exhausted supply"
+    ],
+    "synonyms": [
+      "tired",
+      "drained",
+      "weary",
+      "spent",
+      "fatigued"
+    ],
+    "antonyms": [
+      "energetic",
+      "refreshed",
+      "invigorated",
+      "alert"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "deliberate",
+    "phonetic": "/dɪˈlɪb.ər.ɪt/",
+    "definitionEn": "done consciously and intentionally; careful and unhurried",
+    "definitionCn": "蓄意的；故意的；仔细考虑的",
+    "examples": [
+      "The error was deliberate, not accidental.",
+      "She moved with slow, deliberate steps through the crowded room.",
+      "He made a deliberate effort to improve his relationships."
+    ],
+    "collocations": [
+      "deliberate action",
+      "deliberate attempt",
+      "deliberate decision",
+      "fully deliberate"
+    ],
+    "synonyms": [
+      "intentional",
+      "purposeful",
+      "calculated",
+      "measured",
+      "thoughtful"
+    ],
+    "antonyms": [
+      "accidental",
+      "unintentional",
+      "impulsive"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "acquire",
+    "phonetic": "/əˈkwaɪər/",
+    "definitionEn": "to buy or obtain an asset or object; to learn or develop a skill",
+    "definitionCn": "获得；习得；购置",
+    "examples": [
+      "She acquired fluent Mandarin over three years of study.",
+      "The company acquired a smaller competitor last year.",
+      "Good habits are best acquired when you are young."
+    ],
+    "collocations": [
+      "acquire skills",
+      "acquire knowledge",
+      "recently acquired",
+      "acquire a taste"
+    ],
+    "synonyms": [
+      "obtain",
+      "gain",
+      "secure",
+      "get",
+      "develop"
+    ],
+    "antonyms": [
+      "lose",
+      "surrender",
+      "give up"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "relevant",
+    "phonetic": "/ˈrel.ɪ.vənt/",
+    "definitionEn": "closely connected or appropriate to what is being done or considered",
+    "definitionCn": "相关的；切题的；有意义的",
+    "examples": [
+      "Please only include information that is relevant to the topic.",
+      "His experience is directly relevant to the job requirements.",
+      "The data presented was not relevant to the discussion."
+    ],
+    "collocations": [
+      "highly relevant",
+      "relevant experience",
+      "relevant information",
+      "remain relevant"
+    ],
+    "synonyms": [
+      "applicable",
+      "pertinent",
+      "appropriate",
+      "related",
+      "connected"
+    ],
+    "antonyms": [
+      "irrelevant",
+      "unrelated",
+      "inapplicable"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "sufficient",
+    "phonetic": "/səˈfɪʃ.ənt/",
+    "definitionEn": "enough; as much as is needed",
+    "definitionCn": "足够的；充分的",
+    "examples": [
+      "Do we have sufficient time to complete the report?",
+      "She does not have sufficient experience for the senior role.",
+      "The evidence was sufficient to convict the defendant."
+    ],
+    "collocations": [
+      "sufficient evidence",
+      "sufficient funds",
+      "deemed sufficient",
+      "not sufficient"
+    ],
+    "synonyms": [
+      "enough",
+      "adequate",
+      "ample",
+      "satisfactory"
+    ],
+    "antonyms": [
+      "insufficient",
+      "inadequate",
+      "lacking",
+      "deficient"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "vulnerable",
+    "phonetic": "/ˈvʌl.nər.ə.bəl/",
+    "definitionEn": "susceptible to physical or emotional attack or harm",
+    "definitionCn": "脆弱的；易受伤害的；弱势的",
+    "examples": [
+      "The elderly and children are particularly vulnerable during extreme heat.",
+      "She felt vulnerable when sharing her personal story.",
+      "Cybersecurity systems must protect vulnerable infrastructure."
+    ],
+    "collocations": [
+      "vulnerable group",
+      "feel vulnerable",
+      "highly vulnerable",
+      "vulnerable population"
+    ],
+    "synonyms": [
+      "susceptible",
+      "exposed",
+      "fragile",
+      "defenseless",
+      "at risk"
+    ],
+    "antonyms": [
+      "protected",
+      "strong",
+      "secure",
+      "resilient"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "absorb",
+    "phonetic": "/əbˈzɔːb/",
+    "definitionEn": "to take in or soak up energy, liquid, or knowledge",
+    "definitionCn": "吸收；汲取；承受",
+    "examples": [
+      "A sponge absorbs water quickly.",
+      "She absorbs new information very quickly.",
+      "The plant absorbs carbon dioxide and releases oxygen."
+    ],
+    "collocations": [
+      "absorb information",
+      "absorb light",
+      "absorb shock",
+      "absorb knowledge"
+    ],
+    "synonyms": [
+      "soak up",
+      "take in",
+      "assimilate",
+      "consume",
+      "integrate"
+    ],
+    "antonyms": [
+      "release",
+      "emit",
+      "expel"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "comprehensive",
+    "phonetic": "/ˌkɒm.prɪˈhen.sɪv/",
+    "definitionEn": "including or dealing with all or nearly all elements; thorough",
+    "definitionCn": "全面的；综合的；广泛的",
+    "examples": [
+      "The doctor carried out a comprehensive health check.",
+      "She wrote a comprehensive report covering all aspects of the issue.",
+      "The course provides a comprehensive introduction to programming."
+    ],
+    "collocations": [
+      "comprehensive review",
+      "comprehensive plan",
+      "comprehensive coverage",
+      "comprehensive study"
+    ],
+    "synonyms": [
+      "thorough",
+      "complete",
+      "extensive",
+      "broad",
+      "wide-ranging"
+    ],
+    "antonyms": [
+      "partial",
+      "incomplete",
+      "narrow",
+      "limited"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "transform",
+    "phonetic": "/trænsˈfɔːm/",
+    "definitionEn": "to make a thorough or dramatic change in form, appearance, or character",
+    "definitionCn": "转变；改变；变形",
+    "examples": [
+      "The renovation transformed the old building into a modern office.",
+      "She was transformed by the experience of living abroad.",
+      "Technology is transforming the way we work and communicate."
+    ],
+    "collocations": [
+      "transform into",
+      "completely transform",
+      "transform lives",
+      "transform society"
+    ],
+    "synonyms": [
+      "change",
+      "convert",
+      "alter",
+      "revolutionize",
+      "reshape"
+    ],
+    "antonyms": [
+      "maintain",
+      "keep",
+      "preserve"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "convince",
+    "phonetic": "/kənˈvɪns/",
+    "definitionEn": "to cause someone to believe firmly in the truth of something",
+    "definitionCn": "说服；使确信",
+    "examples": [
+      "She convinced her boss to approve the new project.",
+      "He couldn't convince anyone that his story was true.",
+      "The evidence convinced the jury that he was innocent."
+    ],
+    "collocations": [
+      "convince someone",
+      "hard to convince",
+      "fully convinced",
+      "convince yourself"
+    ],
+    "synonyms": [
+      "persuade",
+      "win over",
+      "assure",
+      "satisfy"
+    ],
+    "antonyms": [
+      "dissuade",
+      "discourage",
+      "doubt"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "emerge",
+    "phonetic": "/ɪˈmɜːdʒ/",
+    "definitionEn": "to come out from somewhere; to become apparent or known",
+    "definitionCn": "涌现；出现；浮出水面",
+    "examples": [
+      "A new pattern is emerging in the data.",
+      "She emerged from the meeting with a new plan.",
+      "He emerged from the accident stronger and more determined."
+    ],
+    "collocations": [
+      "emerge from",
+      "slowly emerge",
+      "emerge as a leader",
+      "new trend emerges"
+    ],
+    "synonyms": [
+      "appear",
+      "arise",
+      "surface",
+      "come out",
+      "develop"
+    ],
+    "antonyms": [
+      "disappear",
+      "retreat",
+      "submerge"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "persist",
+    "phonetic": "/pəˈsɪst/",
+    "definitionEn": "to continue firmly or obstinately in an opinion or course of action",
+    "definitionCn": "坚持；持续；持久",
+    "examples": [
+      "She persisted in her efforts despite multiple rejections.",
+      "The problem persisted even after the repairs were made.",
+      "If symptoms persist for more than three days, see a doctor."
+    ],
+    "collocations": [
+      "persist with",
+      "continue to persist",
+      "persist in",
+      "problem persists"
+    ],
+    "synonyms": [
+      "continue",
+      "carry on",
+      "endure",
+      "persevere",
+      "press on"
+    ],
+    "antonyms": [
+      "give up",
+      "stop",
+      "abandon",
+      "quit"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "interpret",
+    "phonetic": "/ɪnˈtɜː.prɪt/",
+    "definitionEn": "to explain or understand the meaning of something",
+    "definitionCn": "解释；理解；口译",
+    "examples": [
+      "She interpreted the data to mean that sales would increase.",
+      "The law can be interpreted in different ways by different judges.",
+      "He was hired to interpret for the foreign delegation."
+    ],
+    "collocations": [
+      "interpret results",
+      "interpret the law",
+      "broadly interpret",
+      "interpret correctly"
+    ],
+    "synonyms": [
+      "explain",
+      "translate",
+      "analyze",
+      "understand",
+      "construe"
+    ],
+    "antonyms": [
+      "misinterpret",
+      "confuse"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "isolate",
+    "phonetic": "/ˈaɪ.sə.leɪt/",
+    "definitionEn": "to cause a person or place to be alone or apart from others",
+    "definitionCn": "隔离；孤立；使孤立",
+    "examples": [
+      "Patients with infectious diseases must be isolated to prevent spreading.",
+      "The village was isolated from the rest of the region by flooding.",
+      "She felt isolated after moving to a new country where she knew no one."
+    ],
+    "collocations": [
+      "isolate from",
+      "feel isolated",
+      "isolate a problem",
+      "isolate a variable"
+    ],
+    "synonyms": [
+      "separate",
+      "quarantine",
+      "segregate",
+      "disconnect",
+      "insulate"
+    ],
+    "antonyms": [
+      "connect",
+      "integrate",
+      "include",
+      "unite"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  },
+  {
+    "word": "unique",
+    "phonetic": "/juːˈniːk/",
+    "definitionEn": "being the only one of its kind; unlike anything else",
+    "definitionCn": "独特的；唯一的；与众不同的",
+    "examples": [
+      "Every fingerprint is unique to each individual.",
+      "She has a unique style that sets her apart.",
+      "This is a unique opportunity that may not come again."
+    ],
+    "collocations": [
+      "unique experience",
+      "unique opportunity",
+      "unique feature",
+      "completely unique"
+    ],
+    "synonyms": [
+      "singular",
+      "distinctive",
+      "special",
+      "rare",
+      "one-of-a-kind"
+    ],
+    "antonyms": [
+      "common",
+      "ordinary",
+      "typical",
+      "generic"
+    ],
+    "source": "local",
+    "createdAt": "2026-03-25T00:00:00.000Z"
+  }
+]
