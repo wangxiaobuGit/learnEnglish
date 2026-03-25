@@ -1,8 +1,66 @@
+import { useEffect, useState } from 'react'
+import { initializeDB, importDictionary } from './db'
+import { useTheme } from './hooks/useTheme'
+import { useStatsStore } from './stores/useStatsStore'
+import { useFavoriteStore } from './stores/useFavoriteStore'
+import TopBar from './components/layout/TopBar'
+import LeftPanel from './components/layout/LeftPanel'
+import CenterPanel from './components/layout/CenterPanel'
+import RightPanel from './components/layout/RightPanel'
+import QuizModal from './components/quiz/QuizModal'
+import AchievementToast from './components/gamification/AchievementToast'
+import DataBackup from './components/DataBackup'
+
 function App() {
+  const { isDark, toggle } = useTheme()
+  const [dbReady, setDbReady] = useState(false)
+  const [importProgress, setImportProgress] = useState<string | null>(null)
+  const [showBackup, setShowBackup] = useState(false)
+  const loadStats = useStatsStore(s => s.loadStats)
+  const loadAchievements = useStatsStore(s => s.loadAchievements)
+  const updateDueCount = useStatsStore(s => s.updateDueCount)
+  const loadFavorites = useFavoriteStore(s => s.loadFavorites)
+
+  useEffect(() => {
+    async function init() {
+      setImportProgress('正在初始化数据库...')
+      await initializeDB()
+      setImportProgress('正在加载词库...')
+      await importDictionary()
+      await loadStats()
+      await loadAchievements()
+      await updateDueCount()
+      await loadFavorites()
+      setImportProgress(null)
+      setDbReady(true)
+    }
+    init()
+  }, [])
+
+  if (!dbReady) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-[#1a1a2e]">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4" />
+          <p className="text-gray-600 dark:text-gray-400">{importProgress || '加载中...'}</p>
+        </div>
+      </div>
+    )
+  }
+
   return (
-    <div className="min-h-screen bg-gray-50 dark:bg-[#1a1a2e] text-gray-900 dark:text-gray-100">
-      <h1 className="text-2xl font-bold p-4">英语单词学习</h1>
+    <div className="min-h-screen flex flex-col">
+      <TopBar isDark={isDark} onToggleTheme={toggle} onOpenBackup={() => setShowBackup(true)} />
+      <div className="flex flex-1 overflow-hidden">
+        <LeftPanel />
+        <CenterPanel />
+        <RightPanel />
+      </div>
+      <QuizModal />
+      <AchievementToast />
+      {showBackup && <DataBackup onClose={() => setShowBackup(false)} />}
     </div>
   )
 }
+
 export default App
