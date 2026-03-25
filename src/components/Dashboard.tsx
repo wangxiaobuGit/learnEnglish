@@ -5,27 +5,50 @@ import { useStatsStore } from '../stores/useStatsStore'
 import { useQuizStore } from '../stores/useQuizStore'
 import { startLearningWord } from '../services/learningService'
 import { addExp, recordStudyActivity, incrementWordsLearned } from '../services/gamificationService'
+import { WORD_LEVELS } from '../types'
 import type { Word } from '../types'
+
+const ALL_LEVELS = [{ key: '' as const, label: '全部' }, ...WORD_LEVELS]
 
 export default function Dashboard() {
   const [recommendedWords, setRecommendedWords] = useState<Word[]>([])
   const [dueWords, setDueWords] = useState<Word[]>([])
+  const [selectedLevel, setSelectedLevel] = useState<string>('')
+  const [levelCounts, setLevelCounts] = useState<Record<string, number>>({})
   const { setCurrentWord } = useWordStore()
   const { stats, dueReviewCount, onStudyAction, updateDueCount } = useStatsStore()
   const startQuiz = useQuizStore(s => s.startQuiz)
 
   useEffect(() => {
-    loadRecommendedWords()
+    loadLevelCounts()
     loadDueWords()
   }, [])
 
-  async function loadRecommendedWords() {
-    // Get words not yet learned (no learning record)
-    const learnedIds = (await db.learningRecords.toArray()).map(r => r.wordId)
-    const allWords = await db.words.toArray()
-    const unlearned = allWords.filter(w => w.id && !learnedIds.includes(w.id))
+  useEffect(() => {
+    loadRecommendedWords()
+  }, [selectedLevel])
 
-    // Shuffle and pick 8
+  async function loadLevelCounts() {
+    const counts: Record<string, number> = {}
+    const total = await db.words.count()
+    counts[''] = total
+    for (const level of WORD_LEVELS) {
+      counts[level.key] = await db.words.where('level').equals(level.key).count()
+    }
+    setLevelCounts(counts)
+  }
+
+  async function loadRecommendedWords() {
+    const learnedIds = (await db.learningRecords.toArray()).map(r => r.wordId)
+
+    let allWords: Word[]
+    if (selectedLevel) {
+      allWords = await db.words.where('level').equals(selectedLevel).toArray()
+    } else {
+      allWords = await db.words.toArray()
+    }
+
+    const unlearned = allWords.filter(w => w.id && !learnedIds.includes(w.id))
     const shuffled = unlearned.sort(() => Math.random() - 0.5)
     setRecommendedWords(shuffled.slice(0, 8))
   }
@@ -62,7 +85,7 @@ export default function Dashboard() {
     <div className="flex-1 overflow-y-auto p-8 bg-gradient-to-br from-gray-50 to-blue-50/30 dark:from-[#1a1a2e] dark:to-[#16213e]">
       <div className="max-w-3xl mx-auto space-y-8">
 
-        {/* Welcome Section */}
+        {/* Welcome */}
         <div className="text-center py-6 animate-fade-in">
           <h2 className="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-2">
             {getGreeting()}
@@ -75,7 +98,7 @@ export default function Dashboard() {
           </p>
         </div>
 
-        {/* Quick Stats Cards */}
+        {/* Quick Stats */}
         <div className="grid grid-cols-3 gap-4 animate-fade-in-up">
           <div className="bg-white dark:bg-white/5 rounded-2xl p-5 shadow-sm border border-gray-100 dark:border-white/10 hover:shadow-md transition-shadow">
             <div className="text-3xl mb-2">📚</div>
@@ -94,7 +117,7 @@ export default function Dashboard() {
           </div>
         </div>
 
-        {/* Quick Actions */}
+        {/* Review Banner */}
         {dueReviewCount > 0 && (
           <div className="bg-gradient-to-r from-orange-500 to-amber-500 rounded-2xl p-5 text-white shadow-md animate-fade-in-up cursor-pointer hover:shadow-lg transition-shadow"
                onClick={() => startQuiz()}>
@@ -108,7 +131,7 @@ export default function Dashboard() {
           </div>
         )}
 
-        {/* Due for Review */}
+        {/* Due Words */}
         {dueWords.length > 0 && (
           <section className="animate-fade-in-up">
             <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-3">
@@ -121,8 +144,13 @@ export default function Dashboard() {
                   onClick={() => setCurrentWord(word)}
                   className="text-left bg-white dark:bg-white/5 rounded-xl p-4 border border-gray-100 dark:border-white/10 hover:border-orange-300 dark:hover:border-orange-500/50 hover:shadow-md transition-all group"
                 >
-                  <div className="font-semibold text-gray-800 dark:text-gray-100 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">
-                    {word.word}
+                  <div className="flex items-center gap-2">
+                    <span className="font-semibold text-gray-800 dark:text-gray-100 group-hover:text-orange-600 dark:group-hover:text-orange-400 transition-colors">
+                      {word.word}
+                    </span>
+                    {word.levelLabel && (
+                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-gray-100 dark:bg-white/10 text-gray-400">{word.levelLabel}</span>
+                    )}
                   </div>
                   <div className="text-sm text-gray-500 dark:text-gray-400 mt-1 truncate">
                     {word.definitionCn || word.definitionEn}
@@ -133,9 +161,9 @@ export default function Dashboard() {
           </section>
         )}
 
-        {/* Recommended Words */}
+        {/* Level Tabs + Recommended */}
         <section className="animate-fade-in-up">
-          <div className="flex items-center justify-between mb-3">
+          <div className="flex items-center justify-between mb-4">
             <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide">
               推荐学习
             </h3>
@@ -146,6 +174,30 @@ export default function Dashboard() {
               换一批
             </button>
           </div>
+
+          {/* Level Filter Tabs */}
+          <div className="flex gap-2 mb-4 flex-wrap">
+            {ALL_LEVELS.map(level => (
+              <button
+                key={level.key}
+                onClick={() => setSelectedLevel(level.key)}
+                className={`px-3 py-1.5 rounded-lg text-sm font-medium transition-all ${
+                  selectedLevel === level.key
+                    ? 'bg-blue-500 text-white shadow-sm'
+                    : 'bg-white dark:bg-white/5 text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-white/10 hover:border-blue-300 dark:hover:border-blue-500/50'
+                }`}
+              >
+                {level.label}
+                {levelCounts[level.key] !== undefined && (
+                  <span className={`ml-1.5 text-xs ${selectedLevel === level.key ? 'text-blue-100' : 'text-gray-400 dark:text-gray-500'}`}>
+                    {levelCounts[level.key]}
+                  </span>
+                )}
+              </button>
+            ))}
+          </div>
+
+          {/* Word Grid */}
           <div className="grid grid-cols-2 gap-3">
             {recommendedWords.map(word => (
               <button
@@ -154,11 +206,16 @@ export default function Dashboard() {
                 className="text-left bg-white dark:bg-white/5 rounded-xl p-4 border border-gray-100 dark:border-white/10 hover:border-blue-300 dark:hover:border-blue-500/50 hover:shadow-md transition-all group"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-semibold text-gray-800 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-                    {word.word}
-                  </span>
-                  <span className="text-xs text-gray-400 dark:text-gray-500 opacity-0 group-hover:opacity-100 transition-opacity">
-                    点击学习
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="font-semibold text-gray-800 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors truncate">
+                      {word.word}
+                    </span>
+                    {word.levelLabel && (
+                      <span className="text-[10px] px-1.5 py-0.5 rounded bg-gray-100 dark:bg-white/10 text-gray-400 shrink-0">{word.levelLabel}</span>
+                    )}
+                  </div>
+                  <span className="text-xs text-gray-400 dark:text-gray-500 opacity-0 group-hover:opacity-100 transition-opacity shrink-0 ml-2">
+                    学习
                   </span>
                 </div>
                 <div className="text-sm text-gray-500 dark:text-gray-400 mt-1 truncate">
@@ -170,6 +227,12 @@ export default function Dashboard() {
               </button>
             ))}
           </div>
+
+          {recommendedWords.length === 0 && (
+            <div className="text-center py-8 text-gray-400 dark:text-gray-500 text-sm">
+              {selectedLevel ? '该级别的单词已全部学完 🎉' : '所有单词已学完 🎉'}
+            </div>
+          )}
         </section>
 
       </div>

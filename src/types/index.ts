@@ -8,9 +8,18 @@ export interface Word {
   collocations: string[]
   synonyms: string[]
   antonyms: string[]
+  level?: 'junior' | 'senior' | 'cet4' | 'cet6' | ''
+  levelLabel?: string
   source: 'local' | 'api'
   createdAt: string
 }
+
+export const WORD_LEVELS = [
+  { key: 'junior' as const, label: '初中' },
+  { key: 'senior' as const, label: '高中' },
+  { key: 'cet4' as const, label: '四级' },
+  { key: 'cet6' as const, label: '六级' },
+] as const
 
 export interface Favorite {
   id?: number

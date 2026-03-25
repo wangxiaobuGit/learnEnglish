@@ -76,6 +76,8 @@ function mergeWordData(local: Word | null, api: Partial<Word>): Word {
     collocations: local?.collocations || [],
     synonyms: api.synonyms?.length ? api.synonyms : local?.synonyms || [],
     antonyms: api.antonyms?.length ? api.antonyms : local?.antonyms || [],
+    level: local?.level || '',
+    levelLabel: local?.levelLabel || '',
     source: local?.source || 'api',
     createdAt: local?.createdAt || new Date().toISOString(),
   }

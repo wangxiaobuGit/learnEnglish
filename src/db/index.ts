@@ -19,6 +19,19 @@ export class LearnEnglishDB extends Dexie {
       userStats: 'id',
       achievements: '++id, &type',
     })
+    this.version(2).stores({
+      words: '++id, &word, level',
+      favorites: '++id, wordId',
+      learningRecords: '++id, &wordId, nextReviewAt',
+      quizHistory: '++id, wordId, sessionId',
+      userStats: 'id',
+      achievements: '++id, &type',
+    }).upgrade(tx => {
+      // Existing words without level get empty level
+      return tx.table('words').toCollection().modify(word => {
+        if (!word.level) word.level = ''
+      })
+    })
   }
 }
 
@@ -64,11 +77,44 @@ function getDefaultAchievements(): Achievement[] {
 }
 
 export async function importDictionary() {
-  const wordCount = await db.words.count()
-  if (wordCount > 0) return false
+  const base = import.meta.env.BASE_URL
 
-  const response = await fetch(import.meta.env.BASE_URL + 'dictionary.json')
-  const words: Word[] = await response.json()
-  await db.words.bulkAdd(words)
-  return true
+  // Import original dictionary.json (basic words)
+  const wordCount = await db.words.count()
+  if (wordCount === 0) {
+    const response = await fetch(base + 'dictionary.json')
+    const words: Word[] = await response.json()
+    await db.words.bulkAdd(words)
+  }
+
+  // Import level-based dictionaries
+  const levels = ['junior', 'senior', 'cet4', 'cet6']
+  for (const level of levels) {
+    // Check if this level has already been imported
+    const existingCount = await db.words.where('level').equals(level).count()
+    if (existingCount > 0) continue
+
+    try {
+      const resp = await fetch(base + `dicts/${level}.json`)
+      if (!resp.ok) continue
+      const words: Word[] = await resp.json()
+
+      // Batch import, skip duplicates
+      const BATCH_SIZE = 500
+      for (let i = 0; i < words.length; i += BATCH_SIZE) {
+        const batch = words.slice(i, i + BATCH_SIZE)
+        // Filter out words that already exist
+        const newWords: Word[] = []
+        for (const w of batch) {
+          const exists = await db.words.where('word').equalsIgnoreCase(w.word).first()
+          if (!exists) newWords.push(w)
+        }
+        if (newWords.length > 0) {
+          await db.words.bulkAdd(newWords)
+        }
+      }
+    } catch {
+      // Level file not available, skip
+    }
+  }
 }

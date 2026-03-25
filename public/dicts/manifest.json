@@ -1,0 +1,29 @@
+{
+  "levels": [
+    {
+      "key": "junior",
+      "label": "初中",
+      "file": "junior.json",
+      "count": 1997
+    },
+    {
+      "key": "senior",
+      "label": "高中",
+      "file": "senior.json",
+      "count": 2051
+    },
+    {
+      "key": "cet4",
+      "label": "四级",
+      "file": "cet4.json",
+      "count": 1210
+    },
+    {
+      "key": "cet6",
+      "label": "六级",
+      "file": "cet6.json",
+      "count": 1145
+    }
+  ],
+  "totalWords": 6403
+}
