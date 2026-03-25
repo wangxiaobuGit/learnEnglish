@@ -15,7 +15,7 @@ export async function lookupWord(query: string): Promise<Word | null> {
     if (apiData) {
       const merged = mergeWordData(local || null, apiData)
       if (local?.id) {
-        await db.words.update(local.id, merged)
+        await db.words.update(local.id, merged as any)
         return { ...merged, id: local.id }
       } else {
         const id = await db.words.add(merged)
