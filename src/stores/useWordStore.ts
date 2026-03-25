@@ -10,7 +10,7 @@ interface WordStore {
   error: string | null
   lookup: (query: string) => Promise<void>
   search: (prefix: string) => Promise<void>
-  setCurrentWord: (word: Word) => void
+  setCurrentWord: (word: Word | null) => void
 }
 
 export const useWordStore = create<WordStore>((set, get) => ({
@@ -44,5 +44,5 @@ export const useWordStore = create<WordStore>((set, get) => ({
     set({ searchResults: results })
   },
 
-  setCurrentWord: (word: Word) => set({ currentWord: word, error: null }),
+  setCurrentWord: (word: Word | null) => set({ currentWord: word, error: null }),
 }))

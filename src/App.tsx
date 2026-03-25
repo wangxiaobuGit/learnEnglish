@@ -39,17 +39,17 @@ function App() {
 
   if (!dbReady) {
     return (
-      <div className="min-h-screen flex items-center justify-center bg-gray-50 dark:bg-[#1a1a2e]">
-        <div className="text-center">
-          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-500 mx-auto mb-4" />
-          <p className="text-gray-600 dark:text-gray-400">{importProgress || '加载中...'}</p>
+      <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-50 to-blue-50/30 dark:from-[#1a1a2e] dark:to-[#16213e]">
+        <div className="text-center animate-fade-in">
+          <div className="w-12 h-12 border-2 border-blue-500 border-t-transparent rounded-full animate-spin mx-auto mb-4" />
+          <p className="text-gray-500 dark:text-gray-400 text-sm">{importProgress || '加载中...'}</p>
         </div>
       </div>
     )
   }
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col bg-gray-50 dark:bg-[#1a1a2e]">
       <TopBar isDark={isDark} onToggleTheme={toggle} onOpenBackup={() => setShowBackup(true)} />
       <div className="flex flex-1 overflow-hidden">
         <LeftPanel />

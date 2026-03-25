@@ -2,25 +2,18 @@ import { useWordStore } from '../../stores/useWordStore'
 import WordCard from '../word/WordCard'
 import ExampleList from '../word/ExampleList'
 import TagChips from '../word/TagChips'
+import Dashboard from '../Dashboard'
 
 export default function CenterPanel() {
   const currentWord = useWordStore(s => s.currentWord)
 
   if (!currentWord) {
-    return (
-      <main className="flex-1 flex items-center justify-center p-6 bg-gray-50 dark:bg-[#1a1a2e]">
-        <div className="text-center text-gray-400 dark:text-gray-500">
-          <p className="text-5xl mb-4">📖</p>
-          <p className="text-lg">输入一个单词开始学习</p>
-          <p className="text-sm mt-2">在右侧搜索框中输入英文单词</p>
-        </div>
-      </main>
-    )
+    return <Dashboard />
   }
 
   return (
-    <main className="flex-1 overflow-y-auto p-6 bg-gray-50 dark:bg-[#1a1a2e]">
-      <div className="max-w-2xl mx-auto">
+    <main className="flex-1 overflow-y-auto p-8 bg-gradient-to-br from-gray-50 to-blue-50/30 dark:from-[#1a1a2e] dark:to-[#16213e]">
+      <div className="max-w-2xl mx-auto animate-fade-in">
         <WordCard word={currentWord} />
         <ExampleList examples={currentWord.examples} />
         <TagChips label="搭配" icon="🔗" items={currentWord.collocations} color="blue" />

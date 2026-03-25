@@ -9,8 +9,8 @@ import { db } from '../../db'
 import type { LearningRecord } from '../../types'
 
 export default function RightPanel() {
-  const [query, setQuery] = useState('')
-  const { currentWord, isLoading, error, lookup } = useWordStore()
+  const { currentWord } = useWordStore()
+  const setCurrentWord = useWordStore(s => s.setCurrentWord)
   const { isFavorite, addFavorite, removeFavorite } = useFavoriteStore()
   const startQuiz = useQuizStore(s => s.startQuiz)
   const { onStudyAction, updateDueCount, dueReviewCount } = useStatsStore()
@@ -23,15 +23,6 @@ export default function RightPanel() {
       setLearningRecord(null)
     }
   }, [currentWord])
-
-  const handleSearch = async () => {
-    if (!query.trim()) return
-    await lookup(query.trim())
-  }
-
-  const handleKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === 'Enter') handleSearch()
-  }
 
   const handleFavoriteToggle = async () => {
     if (!currentWord?.id) return
@@ -57,85 +48,129 @@ export default function RightPanel() {
     setLearningRecord(record || null)
   }
 
-  const handleStartQuiz = async () => {
-    await startQuiz()
+  const wordIsFav = currentWord?.id ? isFavorite(currentWord.id) : false
+  const mastery = learningRecord?.mastery || 0
+
+  // No word selected — show tips & quick actions
+  if (!currentWord) {
+    return (
+      <aside className="w-64 border-l border-gray-200/80 dark:border-white/10 bg-white/50 dark:bg-[#16213e]/50 backdrop-blur-sm p-5 flex flex-col gap-5 shrink-0">
+        <div className="space-y-4">
+          <h3 className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">快捷操作</h3>
+          <button
+            onClick={() => startQuiz()}
+            className="w-full py-3 bg-gradient-to-r from-purple-500 to-indigo-500 hover:from-purple-600 hover:to-indigo-600 text-white rounded-xl text-sm font-medium transition-all shadow-sm hover:shadow-md"
+          >
+            🧪 开始测验
+          </button>
+          {dueReviewCount > 0 && (
+            <button
+              onClick={() => startQuiz()}
+              className="w-full py-3 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-xl text-sm font-medium transition-all shadow-sm hover:shadow-md"
+            >
+              📈 今日复习 ({dueReviewCount})
+            </button>
+          )}
+        </div>
+
+        <hr className="border-gray-100 dark:border-white/5" />
+
+        <div className="space-y-3">
+          <h3 className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">使用提示</h3>
+          <div className="space-y-2">
+            {[
+              { icon: '🔍', text: '顶栏搜索框查询单词' },
+              { icon: '📚', text: '首页点击推荐单词学习' },
+              { icon: '⭐', text: '收藏单词方便复习' },
+              { icon: '🧪', text: '测验检验学习成果' },
+            ].map((tip, i) => (
+              <div key={i} className="flex items-center gap-2.5 text-sm text-gray-500 dark:text-gray-400">
+                <span className="text-base">{tip.icon}</span>
+                <span>{tip.text}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+      </aside>
+    )
   }
 
-  const wordIsFav = currentWord?.id ? isFavorite(currentWord.id) : false
-
   return (
-    <aside className="w-72 border-l border-gray-200 dark:border-gray-700 bg-white dark:bg-[#16213e] p-4 flex flex-col gap-4 shrink-0">
-      {/* Search */}
-      <div>
-        <label className="text-sm font-medium text-gray-600 dark:text-gray-400 mb-1 block">查询单词</label>
-        <div className="flex gap-2">
-          <input
-            type="text"
-            value={query}
-            onChange={e => setQuery(e.target.value)}
-            onKeyDown={handleKeyDown}
-            placeholder="输入英文单词..."
-            className="flex-1 px-3 py-2 rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-800 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
-          />
-          <button
-            onClick={handleSearch}
-            disabled={isLoading}
-            className="px-4 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition-colors disabled:opacity-50"
-          >
-            {isLoading ? '...' : '查询'}
-          </button>
-        </div>
-        {error && <p className="text-sm text-red-500 mt-1">{error}</p>}
+    <aside className="w-64 border-l border-gray-200/80 dark:border-white/10 bg-white/50 dark:bg-[#16213e]/50 backdrop-blur-sm p-5 flex flex-col gap-4 shrink-0 animate-slide-in-right">
+      {/* Word Actions */}
+      <div className="space-y-2.5">
+        <button
+          onClick={handleFavoriteToggle}
+          className={`w-full py-2.5 rounded-xl text-sm font-medium transition-all ${
+            wordIsFav
+              ? 'bg-amber-50 dark:bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-200 dark:border-amber-500/30 hover:bg-amber-100 dark:hover:bg-amber-500/20'
+              : 'bg-gray-50 dark:bg-white/5 text-gray-600 dark:text-gray-400 border border-gray-200 dark:border-white/10 hover:bg-gray-100 dark:hover:bg-white/10'
+          }`}
+        >
+          {wordIsFav ? '⭐ 已收藏' : '☆ 收藏单词'}
+        </button>
+        <button
+          onClick={handleStartLearning}
+          className="w-full py-2.5 bg-gradient-to-r from-green-500 to-emerald-500 hover:from-green-600 hover:to-emerald-600 text-white rounded-xl text-sm font-medium transition-all shadow-sm hover:shadow-md"
+        >
+          {learningRecord ? '✓ 已加入学习' : '📚 开始学习'}
+        </button>
+        <button
+          onClick={() => setCurrentWord(null)}
+          className="w-full py-2 text-sm text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 transition-colors"
+        >
+          ← 返回首页
+        </button>
       </div>
 
-      {/* Actions for current word */}
-      {currentWord && (
-        <div className="flex flex-col gap-2">
-          <button
-            onClick={handleFavoriteToggle}
-            className={`w-full py-2 rounded-lg text-sm font-medium transition-colors ${
-              wordIsFav
-                ? 'bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-300 hover:bg-yellow-200 dark:hover:bg-yellow-900/50'
-                : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
-            }`}
-          >
-            {wordIsFav ? '⭐ 已收藏' : '☆ 收藏单词'}
-          </button>
-          <button
-            onClick={handleStartLearning}
-            className="w-full py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-sm font-medium transition-colors"
-          >
-            📚 开始学习
-          </button>
+      <hr className="border-gray-100 dark:border-white/5" />
+
+      {/* Mastery */}
+      <div className="space-y-3">
+        <h3 className="text-xs font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-wider">掌握度</h3>
+        <div className="flex gap-1">
+          {[1, 2, 3, 4, 5].map(i => (
+            <div
+              key={i}
+              className={`flex-1 h-2 rounded-full transition-colors ${
+                i <= mastery ? 'bg-green-500' : 'bg-gray-200 dark:bg-white/10'
+              }`}
+            />
+          ))}
         </div>
-      )}
+        <p className="text-xs text-gray-400 dark:text-gray-500">
+          {mastery === 0 && '尚未开始学习'}
+          {mastery === 1 && '刚开始接触'}
+          {mastery === 2 && '有些印象'}
+          {mastery === 3 && '基本掌握'}
+          {mastery === 4 && '熟练掌握'}
+          {mastery === 5 && '完全掌握 🎉'}
+        </p>
+        {learningRecord?.nextReviewAt && (
+          <p className="text-xs text-gray-400 dark:text-gray-500">
+            下次复习: {learningRecord.nextReviewAt}
+          </p>
+        )}
+      </div>
 
-      <hr className="border-gray-200 dark:border-gray-700" />
-
-      {/* Mastery display */}
-      {currentWord && (
-        <div className="text-sm text-gray-600 dark:text-gray-400">
-          <p>掌握度: {'★'.repeat(learningRecord?.mastery || 0)}{'☆'.repeat(5 - (learningRecord?.mastery || 0))}</p>
-          <p className="mt-1">下次复习: {learningRecord?.nextReviewAt || '未开始学习'}</p>
-        </div>
-      )}
-
-      <hr className="border-gray-200 dark:border-gray-700" />
+      <hr className="border-gray-100 dark:border-white/5" />
 
       {/* Quiz & Review */}
-      <div className="flex flex-col gap-2 mt-auto">
+      <div className="flex flex-col gap-2.5 mt-auto">
         <button
-          onClick={handleStartQuiz}
-          className="w-full py-3 bg-purple-500 hover:bg-purple-600 text-white rounded-lg text-sm font-medium transition-colors"
+          onClick={() => startQuiz()}
+          className="w-full py-3 bg-gradient-to-r from-purple-500 to-indigo-500 hover:from-purple-600 hover:to-indigo-600 text-white rounded-xl text-sm font-medium transition-all shadow-sm hover:shadow-md"
         >
           🧪 开始测验
         </button>
-        <button
-          onClick={handleStartQuiz}
-          className="w-full py-3 bg-orange-500 hover:bg-orange-600 text-white rounded-lg text-sm font-medium transition-colors"
-        >
-          📈 今日复习 ({dueReviewCount})
-        </button>
+        {dueReviewCount > 0 && (
+          <button
+            onClick={() => startQuiz()}
+            className="w-full py-3 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white rounded-xl text-sm font-medium transition-all shadow-sm hover:shadow-md"
+          >
+            📈 今日复习 ({dueReviewCount})
+          </button>
+        )}
       </div>
     </aside>
   )
