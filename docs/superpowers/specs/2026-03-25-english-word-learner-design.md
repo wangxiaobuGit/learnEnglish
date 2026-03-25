@@ -1,169 +1,139 @@
-# English Word Learner Desktop App - Design Spec
+# English Word Learner Web App - Design Spec
 
 ## Overview
 
-A desktop English vocabulary learning application built with React + Electron, targeting Chinese English learners. The app replaces traditional word-memorization apps (Baicizhan, Momo) by emphasizing understanding and usage over rote memorization.
+A web-based English vocabulary learning application deployed on GitHub Pages, targeting Chinese English learners. The app replaces traditional word-memorization apps (Baicizhan, Momo) by emphasizing understanding and usage over rote memorization.
 
 **Core principle:** Each word takes < 3 minutes. Every session has feedback. Gamification keeps users coming back.
 
 ## Technology Stack
 
 - **Frontend:** React 18 + TypeScript + TailwindCSS + Vite
-- **Desktop:** Electron (main process manages SQLite, renderer runs React)
-- **Database:** better-sqlite3 (runs in Electron main process, IPC bridge to renderer)
-- **Local dictionary:** ECDICT subset (~30,000 common words, pre-built SQLite shipped with app)
+- **Hosting:** GitHub Pages (static SPA)
+- **Database:** IndexedDB via Dexie.js (browser-local storage)
+- **Local dictionary:** Built-in JSON dictionary (~30,000 common words, bundled as static asset)
 - **External API:** Free Dictionary API (supplements examples, synonyms, collocations)
 - **State management:** Zustand (lightweight, hook-based)
-- **Native rebuild:** `@electron/rebuild` for better-sqlite3 compatibility
+- **Offline:** PWA (Service Worker + manifest) for offline access
 - **UI language:** Chinese
 
 ## Architecture
 
-Four-layer modular design:
+Three-layer modular design (no IPC needed):
 
 ```
 ┌─────────────────────────────────────────┐
 │            UI Layer (React + Tailwind)   │
 │  Left: word list │ Center: details │ Right: query │
 ├─────────────────────────────────────────┤
-│            Dictionary Service Layer      │
-│  Local lookup → Free Dictionary API fallback │
+│            Service Layer                 │
+│  Dictionary │ SM-2 Algorithm │ Quiz │ Gamification │
 ├─────────────────────────────────────────┤
-│            Learning Algorithm Layer      │
-│  SM-2 spaced repetition │ Mastery calc │ Quiz gen │
-├─────────────────────────────────────────┤
-│            Data Storage Layer (SQLite)   │
+│            Data Layer (Dexie.js/IndexedDB)│
 │  Words │ Learning records │ User data │ Achievements │
 └─────────────────────────────────────────┘
 ```
 
-**IPC Bridge:** Electron main process exposes database operations via `ipcMain.handle()`. Renderer calls via `ipcRenderer.invoke()`. All DB access goes through a typed API layer — renderer never touches SQLite directly.
+All layers run in the browser. Services call Dexie.js directly — no IPC bridge needed.
 
-**IPC API Contract (key channels):**
-- `db:words:lookup(word: string)` → `Word | null`
-- `db:words:search(prefix: string)` → `Word[]`
-- `db:words:upsert(word: Word)` → `void`
-- `db:favorites:list()` → `FavoriteWord[]`
-- `db:favorites:add(wordId: number)` → `void`
-- `db:favorites:remove(wordId: number)` → `void`
-- `db:learning:getRecord(wordId: number)` → `LearningRecord | null`
-- `db:learning:getDueForReview()` → `LearningRecord[]`
-- `db:learning:updateRecord(record: LearningRecord)` → `void`
-- `db:quiz:saveResult(result: QuizResult)` → `void`
-- `db:quiz:getSessionHistory(sessionId: string)` → `QuizResult[]`
-- `db:stats:get()` → `UserStats`
-- `db:stats:update(stats: Partial<UserStats>)` → `void`
-- `db:achievements:list()` → `Achievement[]`
-- `db:achievements:unlock(type: string)` → `void`
+## Dictionary Strategy
 
-## ECDICT Strategy
+Ship a **bundled JSON file** (`public/dictionary.json`) containing ~30,000 common English words with Chinese definitions. On first load, the app imports this JSON into IndexedDB for fast querying.
 
-Ship a **pre-built SQLite file** containing ~30,000 common English words (filtered from ECDICT by frequency). This avoids the problem of importing the full 3.4M-entry CSV at runtime.
+- **Build step:** A script (`scripts/build-dictionary.ts`) filters ECDICT CSV by word frequency, maps columns to our schema, and outputs `public/dictionary.json`.
+- **First launch:** App detects empty IndexedDB → imports `dictionary.json` into the `words` table. Shows a progress bar during import (~5-10 seconds).
+- **Subsequent launches:** IndexedDB already populated, skip import.
+- **Long tail:** Words not in the local set are fetched from Free Dictionary API and cached into IndexedDB.
+- **Data backup:** Export/import feature allows users to save all data (favorites, learning records, stats) as a JSON file to prevent data loss from browser clearing.
 
-- **Build step:** A script (`scripts/build-dictionary.ts`) filters ECDICT CSV by word frequency, maps columns to our `words` schema, and produces `resources/dictionary.db`.
-- **Shipped with app:** The pre-built `dictionary.db` is bundled in the Electron `resources/` folder.
-- **First launch:** The app copies `dictionary.db` to the user data directory (`app.getPath('userData')/learnEnglish.db`) and creates additional tables (favorites, learning_records, etc.).
-- **Column mapping:** ECDICT `word` → `word`, `phonetic` → `phonetic`, `translation` → `definition_cn`, `definition` → `definition_en`, `exchange` → parsed for synonyms.
-- **Long tail:** Words not in the local subset are fetched from Free Dictionary API and cached into the same DB.
+## Database Schema (Dexie.js / IndexedDB)
 
-## Database Migrations
+### words
+| Field | Type | Index | Description |
+|-------|------|-------|-------------|
+| id | number (auto) | PK | Auto-increment |
+| word | string | unique | The English word |
+| phonetic | string | | IPA phonetic notation |
+| definitionEn | string | | English definition |
+| definitionCn | string | | Chinese definition |
+| examples | string[] | | Example sentences (aim for 3+) |
+| collocations | string[] | | Common collocations |
+| synonyms | string[] | | Synonym list |
+| antonyms | string[] | | Antonym list |
+| source | string | | 'local' or 'api' |
+| createdAt | string | | ISO timestamp |
 
-Schema versioning via a `schema_version` PRAGMA (`PRAGMA user_version`).
+### favorites
+| Field | Type | Index | Description |
+|-------|------|-------|-------------|
+| id | number (auto) | PK | Auto-increment |
+| wordId | number | indexed | References words.id |
+| addedAt | string | | ISO timestamp |
 
-- On startup, read `PRAGMA user_version` and compare to the app's expected version.
-- Run migration functions sequentially: `migrate_v0_to_v1()`, `migrate_v1_to_v2()`, etc.
-- Each migration is wrapped in a transaction.
-- The initial schema creation counts as v1.
+### learningRecords
+| Field | Type | Index | Description |
+|-------|------|-------|-------------|
+| id | number (auto) | PK | Auto-increment |
+| wordId | number | unique | References words.id |
+| easeFactor | number | | SM-2 ease factor, default 2.5 |
+| interval | number | | Days until next review |
+| repetitions | number | | Consecutive correct recalls |
+| mastery | number | | 0-5 derived proficiency |
+| nextReviewAt | string | indexed | ISO date for next review |
+| lastReviewedAt | string | | ISO timestamp of last review |
+
+### quizHistory
+| Field | Type | Index | Description |
+|-------|------|-------|-------------|
+| id | number (auto) | PK | Auto-increment |
+| wordId | number | indexed | References words.id |
+| quizType | string | | 'choice', 'spell', or 'translate' |
+| isCorrect | boolean | | true or false |
+| sessionId | string | indexed | UUID grouping questions in one session |
+| answeredAt | string | | ISO timestamp |
+
+### userStats (single record, id=1)
+| Field | Type | Description |
+|-------|------|-------------|
+| id | number | Always 1 |
+| totalWordsLearned | number | Lifetime count |
+| streakDays | number | Consecutive study days |
+| lastStudyDate | string | ISO date |
+| exp | number | Total experience points |
+| level | number | Current level (1-50) |
+
+### achievements
+| Field | Type | Index | Description |
+|-------|------|-------|-------------|
+| id | number (auto) | PK | Auto-increment |
+| type | string | unique | Achievement identifier |
+| name | string | | Display name |
+| description | string | | Achievement description |
+| targetValue | number | | Target to unlock |
+| currentValue | number | | Current progress |
+| unlockedAt | string | null | NULL until unlocked |
 
 ## Word Lifecycle
 
-A word progresses through these states:
+1. **Queried:** User searches a word → looked up locally, then API if needed. Row exists in `words`. No learning record yet.
+2. **Favorited:** User clicks favorite → row added to `favorites`. Word appears in left panel.
+3. **Learning:** User clicks "Start Learning" or word appears in quiz → `learningRecords` entry created (easeFactor=2.5, interval=0, repetitions=0, mastery=0, nextReviewAt=today).
+4. **Reviewing:** `nextReviewAt <= today` → word appears in "Today's Review". After review, SM-2 updates the record.
+5. **Mastered:** mastery reaches 5 (sustained high performance). Still reviews but at long intervals.
 
-1. **Queried:** User searches a word → word is looked up (local + API) and displayed. A row exists in `words` table. No learning record yet.
-2. **Favorited:** User clicks the favorite button → row added to `favorites`. The word appears in the left panel word book.
-3. **Learning:** User clicks "Start Learning" or the word appears in a quiz → a `learning_records` row is created with default values (ease_factor=2.5, interval=0, repetitions=0, mastery=0, next_review_at=today).
-4. **Reviewing:** `next_review_at <= today` → word appears in "Today's Review" queue. After review, SM-2 updates the record.
-5. **Mastered:** mastery reaches 5 (derived from sustained high performance). Word still appears in review queue but at long intervals.
-
-**What counts as "learning a word" (+10 EXP):** Creating a new `learning_records` entry (first time only).
-**What counts as "reviewing" (+5 EXP):** Completing a review interaction on a word that already has a learning record.
-**"Today's Review" button:** Fetches all words where `next_review_at <= today`, presents them as flashcards with quality rating (0-5).
-
-## Data Model
-
-### words
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Auto-increment |
-| word | TEXT UNIQUE | The English word |
-| phonetic | TEXT | IPA phonetic notation |
-| definition_en | TEXT | English definition |
-| definition_cn | TEXT | Chinese definition |
-| examples | TEXT (JSON) | Array of example sentences, minimum 3 |
-| collocations | TEXT (JSON) | Common collocations |
-| synonyms | TEXT (JSON) | Synonym list |
-| antonyms | TEXT (JSON) | Antonym list |
-| source | TEXT | 'local' or 'api' |
-| created_at | TEXT | ISO timestamp |
-
-### favorites
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Auto-increment |
-| word_id | INTEGER FK | References words.id |
-| added_at | TEXT | ISO timestamp |
-
-### learning_records
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Auto-increment |
-| word_id | INTEGER FK UNIQUE | References words.id |
-| ease_factor | REAL | SM-2 ease factor, default 2.5 |
-| interval | INTEGER | Days until next review |
-| repetitions | INTEGER | Consecutive correct recalls |
-| mastery | INTEGER | 0-5 derived proficiency: floor(min(5, repetitions * 0.5 + avg_recent_quality * 0.5)) |
-| next_review_at | TEXT | ISO date for next review |
-| last_reviewed_at | TEXT | ISO timestamp of last review |
-
-### quiz_history
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Auto-increment |
-| word_id | INTEGER FK | References words.id |
-| quiz_type | TEXT | 'choice', 'spell', or 'translate' |
-| is_correct | INTEGER | 0 or 1 |
-| session_id | TEXT | UUID grouping questions in one quiz session |
-| answered_at | TEXT | ISO timestamp |
-
-### user_stats
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Always 1 (single user) |
-| total_words_learned | INTEGER | Lifetime count |
-| streak_days | INTEGER | Consecutive study days |
-| last_study_date | TEXT | ISO date |
-| exp | INTEGER | Total experience points |
-| level | INTEGER | Current level (1-50) |
-
-### achievements
-| Column | Type | Description |
-|--------|------|-------------|
-| id | INTEGER PK | Auto-increment |
-| type | TEXT | Achievement identifier |
-| name | TEXT | Display name |
-| description | TEXT | Achievement description |
-| target_value | INTEGER | Target to unlock |
-| current_value | INTEGER | Current progress |
-| unlocked_at | TEXT | NULL until unlocked |
+**EXP triggers:**
+- "Learning a word" (+10 EXP): creating a new `learningRecords` entry (first time only).
+- "Reviewing" (+5 EXP): completing a review on an existing learning record.
+- "Correct quiz answer" (+20 EXP): answering correctly in quiz mode.
 
 ## Dictionary Service (Hybrid Lookup)
 
 1. User enters a word
-2. Query local SQLite `words` table first
+2. Query IndexedDB `words` table first
 3. If found with complete data → return immediately
 4. If missing or incomplete → call Free Dictionary API (`https://api.dictionaryapi.dev/api/v2/entries/en/{word}`)
 5. Merge API results with local data (local CN definition + API examples/synonyms)
-6. Cache merged result back into `words` table
+6. Cache merged result back into IndexedDB
 7. If API fails → return local data only (graceful degradation)
 
 ## SM-2 Spaced Repetition Algorithm
@@ -209,8 +179,8 @@ next_review_at = today + interval days
 
 ### Streak System
 - A "study day" = at least 1 word learned or reviewed
-- Checked against `user_stats.last_study_date`
-- If today - last_study_date > 1 day → streak resets to 0
+- Checked against `userStats.lastStudyDate`
+- If today - lastStudyDate > 1 day → streak resets to 0
 
 ## Quiz System
 
@@ -232,7 +202,7 @@ Quiz sessions: 10 questions per session. Words selected from due-for-review pool
 
 ## UI Layout
 
-### Main Window (three-column)
+### Main Window (three-column, responsive)
 
 **Top bar:** Today's stats (words learned, words to review, streak, level, EXP progress bar)
 
@@ -264,7 +234,7 @@ Quiz sessions: 10 questions per session. Words selected from due-for-review pool
 ### Theme
 - Light mode: white background, blue-gray accents (Notion-like)
 - Dark mode: dark gray background (#1a1a2e), soft highlights
-- Toggle in bottom bar or top bar
+- Toggle in top bar
 - TailwindCSS `dark:` variant classes
 - User preference persisted in localStorage
 
@@ -273,29 +243,31 @@ Quiz sessions: 10 questions per session. Words selected from due-for-review pool
 ```
 learnEnglish/
 ├── package.json
-├── electron/
-│   ├── main.ts              # Electron main process
-│   ├── preload.ts            # IPC bridge
-│   └── database/
-│       ├── index.ts          # DB initialization & migrations
-│       ├── words.ts          # Word CRUD operations
-│       ├── learning.ts       # Learning record operations
-│       ├── quiz.ts           # Quiz history operations
-│       ├── stats.ts          # User stats operations
-│       └── achievements.ts   # Achievement operations
+├── vite.config.ts
+├── tailwind.config.js
+├── tsconfig.json
+├── index.html
+├── public/
+│   ├── dictionary.json           # Pre-built ~30k word dictionary
+│   ├── manifest.json             # PWA manifest
+│   └── sw.js                     # Service Worker for offline
+├── scripts/
+│   └── build-dictionary.ts       # ECDICT CSV → JSON converter
 ├── src/
-│   ├── main.tsx              # React entry
-│   ├── App.tsx               # Root component + router
+│   ├── main.tsx                  # React entry
+│   ├── App.tsx                   # Root component
+│   ├── db/
+│   │   └── index.ts              # Dexie.js database definition & init
 │   ├── components/
 │   │   ├── layout/
 │   │   │   ├── TopBar.tsx        # Stats bar
-│   │   │   ├── LeftPanel.tsx     # Word list
+│   │   │   ├── LeftPanel.tsx     # Word list / favorites
 │   │   │   ├── CenterPanel.tsx   # Word details
 │   │   │   └── RightPanel.tsx    # Query + actions
 │   │   ├── word/
 │   │   │   ├── WordCard.tsx      # Word detail display
 │   │   │   ├── ExampleList.tsx   # Example sentences
-│   │   │   └── TagChips.tsx      # Collocations/synonyms
+│   │   │   └── TagChips.tsx      # Collocations/synonyms chips
 │   │   ├── quiz/
 │   │   │   ├── QuizModal.tsx     # Quiz container
 │   │   │   ├── ChoiceQuiz.tsx    # Multiple choice
@@ -307,28 +279,38 @@ learnEnglish/
 │   │       ├── ExpBar.tsx        # EXP progress bar
 │   │       └── AchievementToast.tsx # Achievement popup
 │   ├── services/
-│   │   ├── dictionaryService.ts  # Hybrid lookup logic
+│   │   ├── dictionaryService.ts  # Hybrid lookup (local + API)
 │   │   ├── learningService.ts    # SM-2 algorithm
 │   │   ├── quizService.ts        # Quiz generation
-│   │   ├── gamificationService.ts # EXP/level/achievement calc
-│   │   └── ipcClient.ts         # Typed IPC wrapper
+│   │   └── gamificationService.ts # EXP/level/achievement calc
+│   ├── stores/
+│   │   ├── useWordStore.ts       # Current word state
+│   │   ├── useFavoriteStore.ts   # Favorites state
+│   │   ├── useQuizStore.ts       # Quiz session state
+│   │   └── useStatsStore.ts      # User stats & achievements
 │   ├── hooks/
-│   │   ├── useWord.ts
-│   │   ├── useFavorites.ts
-│   │   ├── useQuiz.ts
-│   │   ├── useStats.ts
-│   │   └── useTheme.ts
+│   │   └── useTheme.ts           # Dark mode toggle
 │   ├── types/
 │   │   └── index.ts              # TypeScript interfaces
 │   └── styles/
 │       └── globals.css           # Tailwind base + custom styles
-├── resources/
-│   └── ecdict.csv                # ECDICT dictionary data
-├── tailwind.config.js
-├── vite.config.ts
-├── electron-builder.json
-└── tsconfig.json
+└── .github/
+    └── workflows/
+        └── deploy.yml            # GitHub Actions → GitHub Pages
 ```
+
+## GitHub Pages Deployment
+
+- GitHub Actions workflow: on push to `main`, run `npm run build`, deploy `dist/` to GitHub Pages.
+- Vite config: set `base` to repo name for correct asset paths.
+- SPA routing: use hash router (`/#/`) to avoid 404s on page refresh.
+
+## Data Backup & Restore
+
+Since data lives in browser IndexedDB, provide export/import:
+- **Export:** Serialize all tables (favorites, learningRecords, quizHistory, userStats, achievements) to a JSON file for download.
+- **Import:** Read JSON file, validate schema, upsert into IndexedDB.
+- Accessible from a settings/gear icon in the top bar.
 
 ## Phase 4 - Future Extensions (Design Only)
 
@@ -365,10 +347,10 @@ learnEnglish/
 - Highlight words on any webpage
 - Quick lookup via popup
 - Add to favorites directly from browser
-- Sync with desktop app via shared SQLite or API
+- Sync with main app via shared IndexedDB or API
 
 ### Multi-device Sync
 - Add user authentication (email/OAuth)
-- Cloud database (PostgreSQL/Supabase)
+- Cloud database (Supabase/Firebase)
 - Sync queue for offline-first architecture
 - Conflict resolution: last-write-wins for simple fields
